@@ -13,4 +13,4 @@ timestamp: '1970-01-01T00:00:00Z'
 # HelixPay Core
 
 # Citations
-1. `data/overview.md:L15-L21`
+1. [data/overview.md:L15-L21](../../data/overview.md#L15-L21)

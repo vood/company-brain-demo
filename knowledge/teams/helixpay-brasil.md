@@ -17,4 +17,4 @@ timestamp: '1970-01-01T00:00:00Z'
 # HelixPay Brasil
 
 # Citations
-1. `data/overview.md:L7-L12`
+1. [data/overview.md:L7-L12](../../data/overview.md#L7-L12)

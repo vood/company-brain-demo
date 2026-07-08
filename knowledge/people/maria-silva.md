@@ -14,11 +14,11 @@ distinct_from:
 
 # Maria Silva
 
-> **Not to be confused with:** [Maria Santos](/people/maria-santos.md).
+> **Not to be confused with:** [Maria Santos](./maria-santos.md).
 
 # Current
-- **role**: Head of Sales, Brasil _(as of 2026-04-15)_ — _OfficialRecord_, `data/org-chart.md:L61-L66`
+- **role**: Head of Sales, Brasil _(as of 2026-04-15)_ — _OfficialRecord_, [data/org-chart.md:L61-L66](../../data/org-chart.md#L61-L66)
 
 # Citations
-1. `data/interviews/customer_success/Maria_Santos.md:L16-L19`
-2. `data/org-chart.md:L61-L66`
+1. [data/interviews/customer_success/Maria_Santos.md:L16-L19](../../data/interviews/customer_success/Maria_Santos.md#L16-L19)
+2. [data/org-chart.md:L61-L66](../../data/org-chart.md#L61-L66)

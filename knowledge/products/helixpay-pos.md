@@ -14,7 +14,7 @@ distinct_from:
 
 # HelixPay POS
 
-> **Not to be confused with:** [HelixPay POS Self-Service](/products/helixpay-pos-self-service.md).
+> **Not to be confused with:** [HelixPay POS Self-Service](./helixpay-pos-self-service.md).
 
 # Citations
-1. `data/overview.md:L17-L21`
+1. [data/overview.md:L17-L21](../../data/overview.md#L17-L21)

@@ -12,12 +12,12 @@ Each concept links to its sources; contested and superseded facts are flagged in
 
 ## Contents
 
-- [People](/people/index.md) — 13
-- [Teams](/teams/index.md) — 3
-- [Products](/products/index.md) — 5
-- [Customers](/customers/index.md) — 2
-- [Projects](/projects/index.md) — 4
-- [Metrics](/concepts/index.md)
+- [People](./people/index.md) — 13
+- [Teams](./teams/index.md) — 3
+- [Products](./products/index.md) — 5
+- [Customers](./customers/index.md) — 2
+- [Projects](./projects/index.md) — 4
+- [Metrics](./concepts/index.md)
 
 ## Provenance
 

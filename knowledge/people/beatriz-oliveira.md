@@ -13,4 +13,4 @@ timestamp: '1970-01-01T00:00:00Z'
 # Beatriz Oliveira
 
 # Citations
-1. `data/org-chart.md:L42-L46`
+1. [data/org-chart.md:L42-L46](../../data/org-chart.md#L42-L46)

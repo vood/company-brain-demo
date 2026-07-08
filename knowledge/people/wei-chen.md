@@ -13,4 +13,4 @@ timestamp: '1970-01-01T00:00:00Z'
 # Wei Chen
 
 # Citations
-1. `data/org-chart.md:L9-L17`
+1. [data/org-chart.md:L9-L17](../../data/org-chart.md#L9-L17)

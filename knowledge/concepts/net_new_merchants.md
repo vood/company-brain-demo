@@ -13,4 +13,4 @@ timestamp: '2026-04-21T00:00:00Z'
 
 | Period | Value | Unit | Plan | Source |
 |---|---|---|---|---|
-| Q1-2026 | 412 | count | 380 | `data/all-hands-2026-04-15.md:L15-L18` |
+| Q1-2026 | 412 | count | 380 | [data/all-hands-2026-04-15.md:L15-L18](../../data/all-hands-2026-04-15.md#L15-L18) |

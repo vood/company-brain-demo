@@ -13,4 +13,4 @@ timestamp: '2026-04-22T00:00:00Z'
 
 | Period | Value | Unit | Plan | Source |
 |---|---|---|---|---|
-| Q1-2026 | SGD 14.2 | SGD_millions | SGD 16 | `data/board-update-2026-04-22.md:L17-L21` |
+| Q1-2026 | SGD 14.2 | SGD_millions | SGD 16 | [data/board-update-2026-04-22.md:L17-L21](../../data/board-update-2026-04-22.md#L17-L21) |

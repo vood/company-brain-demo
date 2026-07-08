@@ -14,7 +14,7 @@ distinct_from:
 
 # Daniel Tan
 
-> **Not to be confused with:** [Tan Wei Ming](/people/tan-wei-ming.md).
+> **Not to be confused with:** [Tan Wei Ming](./tan-wei-ming.md).
 
 # Citations
-1. `data/org-chart.md:L19-L22`
+1. [data/org-chart.md:L19-L22](../../data/org-chart.md#L19-L22)
