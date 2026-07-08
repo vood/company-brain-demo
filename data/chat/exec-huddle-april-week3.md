@@ -17,7 +17,7 @@ bom dia from a delayed flight at GRU 🙃
 ☕
 
 **Mon Apr 13 09:33 — Wei Chen**
-quick reminder: all-hands wednesday 11am SGT. boon you're up first, then sofia, then daniel on confluence. priya wraps with codos. let's keep it tight, sub-50.
+quick reminder: all-hands wednesday 11am SGT. boon you're up first, then sofia, then daniel on confluence. priya wraps with company brain. let's keep it tight, sub-50.
 
 **Mon Apr 13 09:34 — Sofia Almeida**
 copy. i'll need 5 min not 8.
@@ -172,7 +172,7 @@ a couple of things this week. (1) WBR tomorrow, (2) board pre-read by wednesday 
 on track for board pre-read.
 
 **Mon Apr 20 08:51 — Priya Raman**
-codos kicked off this morning. priya raman is the day-to-day owner from our side. they have read access to the data drop we put together last week.
+the company-brain engagement kicked off this morning. priya raman is the day-to-day owner from our side. they have read access to the data drop we put together last week.
 
 **Mon Apr 20 08:52 — Wei Chen**
 🙏

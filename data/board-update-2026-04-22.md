@@ -12,7 +12,7 @@ Two-week cadence update ahead of the May 12 meeting. Three things to flag, in or
 
 We are re-baselining the engineering platform unification program ("Confluence") from end-of-Q2 to end-of-Q3. The cause is the merchant ID schema migration which is the foundation for everything downstream. Dual-write reconciliation is at 99.6% match, we need 100% before cutover, and the long tail of edge cases is taking longer than estimated. Daniel will have a re-baselined plan with milestones by April 30 and we'll walk it through at the May meeting.
 
-This affects the timing of the Codos engagement value as well. We had assumed agent infrastructure could light up in Q3 on top of the unified platform. That now slides to Q4. Codos kicked off this week, scope is unchanged.
+This affects the timing of the company-brain engagement value as well. We had assumed agent infrastructure could light up in Q3 on top of the unified platform. That now slides to Q4. The company-brain work kicked off this week, scope is unchanged.
 
 **2. Q2 revenue is at risk.**
 

@@ -89,6 +89,6 @@
 
 **A:** i came in with the brasil acquisition in 2023, same wave as marco. i was head of cs at the company we were before. so two and a half years now in this role under the helixpay name.
 
-### Q: Last question — what should a candidate working on the codos engagement know about cs in brasil specifically?
+### Q: Last question — what should a candidate working on the company-brain engagement know about cs in brasil specifically?
 
 **A:** that the data exists but it doesn't talk to itself. ticket data in zendesk, usage data in the warehouse, csm notes in gainsight and partly in our internal tool, product feedback in beatriz's slack channels and partly in jira, finance data with carlos rodrigues. all real, all separate. the system that connects them is currently me and my csms in our heads. that's the work. and i'll add — bilingual matters. half of our merchant verbatims are in portuguese and a lot of internal slack is in portuguese too. whatever gets built has to handle that or it's not useful here.

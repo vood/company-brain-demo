@@ -63,7 +63,7 @@
 
 ## Phase 5: Problems & Ideas
 
-### Q: You're part of the codos kickoff. What do you want out of an ai system.
+### Q: You're part of the company-brain kickoff. What do you want out of an ai system.
 
 **A:** i want a system that knows our infra. specifically — right now if i'm not on call but i get pinged because someone needs context, i have no fast way to get that context. i have to log into datadog click through dashboards check pagerduty history check the recent deploys in github read the slack thread. fifteen twenty minutes minimum to get oriented. if i could ask "what's the state of the dual-write system in the last hour and what changed in the last day" and get a real answer i'd save hours a week. multiply that by every senior engineer.
 

@@ -55,7 +55,7 @@
 
 **A:** a saas management platform — torii or zylo or one of those — that connects to our spend and our identity provider and gives me automatic discovery plus utilization data. right now i'm building that picture by hand and it's going to be stale the day i finish it.
 
-### Q: What about the codos work — does any of it touch you.
+### Q: What about the company-brain work — does any of it touch you.
 
 **A:** indirectly. priya raman has mentioned it. mostly it sits at the application layer not the infra layer so it's not on my plate but i'd expect to be involved when it comes to identity and access — agents acting on behalf of users is a permissions question and that's my territory. i'd want to be in those conversations early.
 

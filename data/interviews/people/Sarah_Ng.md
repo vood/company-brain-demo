@@ -47,13 +47,13 @@
 
 ## Phase 5: Problems & Ideas
 
-### Q: If the codos engagement delivered exactly what it promises, what's your ask.
+### Q: If the company-brain engagement delivered exactly what it promises, what's your ask.
 
 **A:** cut onboarding time. genuinely. if a new joiner can ask "how does the brazil tap-loyalty integration handle a refund" and get a real answer with the relevant context instead of pinging an engineer, that is the single biggest people-ops unlock i can think of. i've talked about this with priya raman — for me this is the headline outcome of the engagement. i'm less invested in the sales agent or the exec briefing piece. onboarding is where the pain is.
 
 ### Q: What's the gap between what leadership thinks people-ops is doing and what's actually happening.
 
-**A:** there's a perception that we under-invest in onboarding and that's why ramp is slow. the reality is we invest a normal amount and ramp is slow because the company doesn't write things down. that distinction matters because the fix isn't more onboarding budget, it's tooling and culture around documentation. the codos work is exactly that fix in my read.
+**A:** there's a perception that we under-invest in onboarding and that's why ramp is slow. the reality is we invest a normal amount and ramp is slow because the company doesn't write things down. that distinction matters because the fix isn't more onboarding budget, it's tooling and culture around documentation. the company-brain work is exactly that fix in my read.
 
 ## Phase 6: Calibration
 

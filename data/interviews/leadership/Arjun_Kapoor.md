@@ -19,7 +19,7 @@
 
 ### Q: How much of your week is internal vs external?
 
-**A:** sixty internal forty external roughly. external is investors, a couple of large enterprise prospects who want to meet a technical exec, and partner conversations on the rails side. internal is mostly daniel, sara, vikram, and increasingly the codos folks.
+**A:** sixty internal forty external roughly. external is investors, a couple of large enterprise prospects who want to meet a technical exec, and partner conversations on the rails side. internal is mostly daniel, sara, vikram, and increasingly the company-brain folks.
 
 ## Phase 2: Knowledge & Expertise
 
@@ -33,11 +33,11 @@
 
 ### Q: What does the architecture look like the day after confluence ships?
 
-**A:** shared services, single code deploy across both geos, one auth one payments-core one fraud. the brazil-specific logic lives behind feature flags inside the same codebase rather than as a parallel codebase. that's the load-bearing piece. on top of that i want ai agent infrastructure as a first-class concern not a side project — meaning the ontology layer the codos team is building, an agent runtime, evals, and the right hooks into our data so internal agents can answer questions without an engineer in the loop.
+**A:** shared services, single code deploy across both geos, one auth one payments-core one fraud. the brazil-specific logic lives behind feature flags inside the same codebase rather than as a parallel codebase. that's the load-bearing piece. on top of that i want ai agent infrastructure as a first-class concern not a side project — meaning the ontology layer the company-brain team is building, an agent runtime, evals, and the right hooks into our data so internal agents can answer questions without an engineer in the loop.
 
 ### Q: Anything you'd do differently if you were rewinding twelve months?
 
-**A:** yes. we should have built data infrastructure first and code-unification second. we did it the other way around. if we had a clean unified data layer first, the merchant id problem would have surfaced earlier and we would have solved it as a data problem not a migration-blocking-everything-else problem. that's the lesson i'm carrying into the codos work — get the data shape right first.
+**A:** yes. we should have built data infrastructure first and code-unification second. we did it the other way around. if we had a clean unified data layer first, the merchant id problem would have surfaced earlier and we would have solved it as a data problem not a migration-blocking-everything-else problem. that's the lesson i'm carrying into the company-brain work — get the data shape right first.
 
 ## Phase 3: Processes & Tools
 
@@ -51,9 +51,9 @@
 
 ## Phase 5: Problems & Ideas
 
-### Q: How do you feel about the codos engagement now versus when it started.
+### Q: How do you feel about the company-brain engagement now versus when it started.
 
-**A:** more bought in than i was. i'll say that plainly. when priya first pitched it i was skeptical — we had confluence on the burner and i didn't want a second platform program competing for attention. what changed my mind was two things. one, the codos team is not asking my engineers to build the ontology, they're building it on top of our data, that's the right shape. two, when i actually mapped out what an internal agent layer looks like a year from now i couldn't see how we'd build it organically — eng would always deprioritize it. so having an external forcing function is useful. i still want to see the q3 deliverable before i declare it a win but i'm not skeptical the way i was in january.
+**A:** more bought in than i was. i'll say that plainly. when priya first pitched it i was skeptical — we had confluence on the burner and i didn't want a second platform program competing for attention. what changed my mind was two things. one, the company-brain team is not asking my engineers to build the ontology, they're building it on top of our data, that's the right shape. two, when i actually mapped out what an internal agent layer looks like a year from now i couldn't see how we'd build it organically — eng would always deprioritize it. so having an external forcing function is useful. i still want to see the q3 deliverable before i declare it a win but i'm not skeptical the way i was in january.
 
 ### Q: What's the biggest risk on your radar that isn't confluence.
 

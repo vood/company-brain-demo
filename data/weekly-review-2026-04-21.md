@@ -9,7 +9,7 @@
 - Confluence: **slipping. Working assumption is now end of Q3 (September), not end of Q2 (June).** Daniel and Arjun acknowledged in the meeting. Communication plan to the company TBD — we agreed not to surface this in next all-hands until we have a re-baselined plan.
 - NPS: aggregate (all segments, all geos) is **47**. SEA enterprise is 62 (the number we used at all-hands). Brazil SMB is 31. Marco's team is concerned about Brazil tier-2 churn risk.
 - Three enterprise churns confirmed in March (Lazada SG midmarket, Cosmos Hotels, Banco Verde — source sheet not included in this data drop). Combined ARR loss SGD 340K.
-- Codos engagement begins this week. Priya owning.
+- Company-brain engagement begins this week. Priya owning.
 
 ## Revenue
 
@@ -36,7 +36,7 @@ We agreed:
 1. Daniel re-baselines the plan formally by April 30.
 2. Wei communicates to the board at the May meeting (May 12).
 3. Internal communication held until re-baseline is signed off.
-4. Codos work that depended on post-Confluence platform should plan for Q4, not Q3.
+4. Company-brain work that depended on post-Confluence platform should plan for Q4, not Q3.
 
 Wei was not happy. Reasonable.
 
@@ -74,7 +74,7 @@ Brasil SMB drop of 8 points is real and concerning. Marco's working theory: supp
 | Re-baseline Confluence plan with milestones and dependencies | Daniel  | Apr 30  |
 | Brasil pipeline cleanup; commit June number                  | Sofia   | May 5   |
 | Aggregate vs segment NPS framing — write up for Wei          | Marco   | Apr 28  |
-| Codos kickoff and scope alignment                            | Priya   | Apr 25  |
+| Company-brain kickoff and scope alignment                            | Priya   | Apr 25  |
 | Tap-attach hypothesis testing                                | Beatriz | May 15  |
 | Q2 target revision proposal                                  | Boon    | Apr 30  |
 

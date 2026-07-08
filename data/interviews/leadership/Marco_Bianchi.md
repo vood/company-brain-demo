@@ -61,7 +61,7 @@
 
 ### Q: What's the gap between the leadership story and the cs reality right now?
 
-**A:** the nps gap. the brazil tier two churn risk. and the support response time in brazil. i don't think any of those are hidden — wei and priya know — but the all-hands tone last week was more upbeat than the weekly review tone. that's not unusual but candidates for the codos work should know that what people hear in all-hands is not the full picture.
+**A:** the nps gap. the brazil tier two churn risk. and the support response time in brazil. i don't think any of those are hidden — wei and priya know — but the all-hands tone last week was more upbeat than the weekly review tone. that's not unusual but candidates for the company-brain work should know that what people hear in all-hands is not the full picture.
 
 ## Phase 6: Calibration
 

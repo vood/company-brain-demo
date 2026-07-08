@@ -1,6 +1,6 @@
 # HelixPay — Orientation note
 
-*Written by Priya Raman (COO) for the Codos team starting their engagement, April 22, 2026. Light edit pass only.*
+*Written by Priya Raman (COO) for the company-brain team starting their engagement, April 22, 2026. Light edit pass only.*
 
 This is meant to give you a map before you dive into the rest of the dump. Treat it as my framing, not as ground truth — when other documents disagree with this, please trust the documents.
 
@@ -28,7 +28,7 @@ Three things matter more than everything else combined.
 
 **CRM migration.** We're partway through moving from Pipedrive to HubSpot. Most of the SEA team has switched. Brazil hasn't. History didn't fully migrate. Sofia Almeida (CRO) owns it. Sales reps have feelings about it. You'll see those feelings in the interviews.
 
-**AI transformation.** Codos engagement, kicked off this month. The point of all of this. I own it from our side.
+**AI transformation.** Company-brain engagement, kicked off this month. The point of all of this. I own it from our side.
 
 ## The numbers, briefly
 
