@@ -1,58 +1,158 @@
-# Company Brain demo
+# Company Brain Demo
 
-A **company brain** turns a company's scattered context — docs, transcripts, dashboards, conversations — into something AI agents can reason over reliably. This repo is a demo of that idea, built on `data/`: a snapshot from a fictional B2B payments company called **HelixPay**.
+An agent-queryable company brain for a fictional B2B payments company, HelixPay.
 
-## What it does
+The repo starts with a messy company data dump in `data/` and ships a checked-in
+knowledge bundle in `knowledge/`. The demo is designed to answer company-context
+questions with resolved entities, dated facts, contradictions, metrics, and source
+citations.
 
-The repo includes a checked-in `knowledge/` bundle built from the raw dump and exposes a programmatic interface for answering deep questions about the company. The consumer is an AI agent, not a human at a search box.
+## Quick Start
 
-Design goals:
-
-- **Agent-friendly.** The interface is built for an AI agent to call — CLI, HTTP, MCP, or library.
-- **Deep questions, good answers, reasonable time.** The interesting queries don't have single-passage answers. They cut across the dataset; they involve staleness, aliases, hierarchy, contradictions; they need source attribution.
-- **Built for a moving target.** New files arrive, old ones get updated, things get re-imported. The architecture treats re-ingestion as a first-class operation, not a rewrite.
-- **Live in production** — not a local-only toy.
-
-## Quick start
+Use Node 20 or newer.
 
 ```bash
-pnpm install
-pnpm brain stats
-pnpm brain contradictions
-pnpm brain entity "Maria Santos"
-pnpm brain ask "why did Confluence slip and what does that do to company brain?"
+npm install
+npm run brain -- stats
+npm run brain -- contradictions
+npm run brain -- entity "Maria Santos"
+npm run brain -- metric nps
 ```
 
-The demo works without an API key. `knowledge/compiled/ontology.json` is the structured artifact loaded by the CLI, HTTP server, MCP server, and library API. The rest of `knowledge/` is the same curated content emitted as an Open Knowledge Format-style markdown bundle for agents that prefer files.
+Start the HTTP API:
 
-Optional LLM synthesis is additive: if `ANTHROPIC_API_KEY` is set, `brain ask` can synthesize prose from the same evidence bundle. Without it, the command still returns resolved entities, ranked evidence, and citations.
-
-## Demo coverage
-
-The checked-in brain includes enough curated facts to exercise the hard parts of the dataset:
-
-- Entity resolution: Maria Santos vs. Maria Silva, Daniel Tan vs. Tan Wei Ming, POS vs. POS Self-Service.
-- Contradictions and staleness: June Confluence messaging vs. the Q3 board/internal timeline; Q3 vs. Q4 company-brain platform value.
-- Metrics with scope: Q1 revenue, Q2 pacing gap, NPS by segment, Brazil SMB ARR at risk.
-- Customer/product causal chains: Tap + Loyalty reconciliation defect, Açaí Express risk, Cosmos Hotels churn, multi-property reporting blocker.
-- Org graph: reporting chains and key ownership relationships.
-
-## What's in `data/`
-
-```
-overview.md                     COO orientation note
-org-chart.md                    Org chart, mid-April 2026
-all-hands-2026-04-15.md         Company meeting transcript
-weekly-review-2026-04-21.md     Weekly business review
-board-update-2026-04-22.md      Board email
-q1-2026-results.pdf             Q1 financials
-board-deck-q1-2026.pdf          Board deck
-interviews/                     24 employee Q&A interviews
-dashboards/                     HTML dashboard exports
-images/                         Charts and screenshots (JPEG)
-chat/                           Slack channel exports
-email/                          Customer and exec email threads
-code/                           GitHub contributor analysis
+```bash
+npm run serve
 ```
 
-It's deliberately what a company would actually hand over on day one: multiple formats, inconsistent naming, mixed languages, stale alongside fresh, noise alongside signal, internal contradictions. The CEO has no structured interview in this sample; CEO context appears in the all-hands transcript, board update, exec chat, and email threads.
+Then query it:
+
+```bash
+curl http://localhost:8787/stats
+curl "http://localhost:8787/search?q=Confluence"
+```
+
+## What Works Offline
+
+No API key is required for the demo. The checked-in structured brain lives at:
+
+```text
+knowledge/compiled/ontology.json
+```
+
+That file is loaded by the CLI, HTTP API, MCP server, and library layer. The rest of
+`knowledge/` is the same curated content emitted as markdown concept files for agents
+that prefer browsing a file bundle.
+
+The offline brain currently contains:
+
+- 44 source documents
+- 27 resolved entities
+- 31 sourced claims
+- 15 graph relationships
+- 10 scoped metrics
+
+## Useful Commands
+
+```bash
+npm run typecheck
+npm run brain -- stats
+npm run brain -- find Maria
+npm run brain -- entity "Project Confluence"
+npm run brain -- claims "Project Confluence"
+npm run brain -- contradictions
+npm run brain -- org "Maria Santos"
+npm run brain -- neighbors "HX-LOY-487"
+npm run brain -- search "Brazil SMB NPS"
+npm run brain -- ask "why did Confluence slip?"
+```
+
+`brain ask` returns an evidence bundle: resolved entities, ranked supporting facts,
+and citations. If `ANTHROPIC_API_KEY` is set, it can also synthesize prose from that
+same evidence. Without a key, it still returns the evidence.
+
+## HTTP Endpoints
+
+```text
+GET /stats
+GET /entity/:name
+GET /find?q=&kind=
+GET /claims/:subject?predicate=
+GET /contradictions
+GET /org/:person
+GET /neighbors/:entity?type=&dir=
+GET /metric/:name?scope=
+GET /search?q=
+GET /ask?q=
+POST /ask
+```
+
+Example:
+
+```bash
+curl "http://localhost:8787/entity/Maria%20Santos"
+```
+
+## Demo Coverage
+
+The checked-in brain is curated to exercise the difficult parts of messy company
+context:
+
+- Entity resolution: Maria Santos vs. Maria Silva, Daniel Tan vs. Tan Wei Ming, POS
+  vs. POS Self-Service.
+- Contradictions and staleness: public June Confluence messaging vs. the internal Q3
+  board timeline; Q3 vs. Q4 company-brain platform value.
+- Scoped metrics: Q1 revenue, Q2 pacing gap, NPS by segment, Brazil SMB ARR at risk.
+- Customer and product causal chains: Tap + Loyalty reconciliation defect, Açaí
+  Express risk, Cosmos Hotels churn, multi-property reporting blocker.
+- Org graph: reporting chains and ownership relationships.
+
+## Repository Layout
+
+```text
+data/                         raw company corpus
+knowledge/compiled/           structured ontology loaded by code
+knowledge/{people,...}/       markdown concept bundle with citations
+src/query/                    query engine and evidence bundles
+src/interfaces/               CLI, HTTP, and MCP surfaces
+src/ingest/                   optional ingestion pipeline
+api/                          Vercel serverless entrypoint
+scripts/serve.ts              local HTTP server
+```
+
+## Raw Corpus
+
+`data/` contains the original HelixPay snapshot:
+
+```text
+overview.md
+org-chart.md
+all-hands-2026-04-15.md
+weekly-review-2026-04-21.md
+board-update-2026-04-22.md
+q1-2026-results.pdf
+board-deck-q1-2026.pdf
+interviews/
+dashboards/
+images/
+chat/
+email/
+code/
+```
+
+It is intentionally messy: multiple formats, inconsistent naming, stale and fresh
+sources side by side, Portuguese and English content, and source contradictions.
+
+## Optional Ingestion
+
+The demo does not require re-ingestion. `knowledge/` is checked in so it works from a
+fresh clone.
+
+The ingestion pipeline is still included for extension:
+
+```bash
+npm run ingest
+```
+
+That path uses cached or live structured extraction and is useful when adding more
+documents. For the shipped demo, use the checked-in `knowledge/` bundle.
