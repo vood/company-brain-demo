@@ -1,128 +1,89 @@
-# Company Brain Demo
+# HelixPay Company Knowledgebase
 
-An agent-queryable company brain for a fictional B2B payments company, HelixPay.
+This repository contains a source-backed knowledgebase for a fictional B2B payments
+company, **HelixPay**.
 
-The repo starts with a messy company data dump in `data/` and ships a checked-in
-knowledge bundle in `knowledge/`. The demo is designed to answer company-context
-questions with resolved entities, dated facts, contradictions, metrics, and source
-citations.
+It has two parts:
 
-## Quick Start
+- `data/` — the original messy company context dump.
+- `knowledge/` — a curated, agent-readable knowledgebase compiled from that dump.
 
-Use Node 20 or newer.
+There is no app server, API, package install, or runtime required. The deliverable is
+the knowledgebase itself.
 
-```bash
-npm install
-npm run brain -- stats
-npm run brain -- contradictions
-npm run brain -- entity "Maria Santos"
-npm run brain -- metric nps
-```
+## What Is Included
 
-Start the HTTP API:
+The checked-in knowledgebase covers:
 
-```bash
-npm run serve
-```
+- 44 source documents
+- 27 resolved entities
+- 31 sourced claims
+- 15 relationship edges
+- 10 scoped metrics
 
-Then query it:
-
-```bash
-curl http://localhost:8787/stats
-curl "http://localhost:8787/search?q=Confluence"
-```
-
-## What Works Offline
-
-No API key is required for the demo. The checked-in structured brain lives at:
+The structured source of truth is:
 
 ```text
 knowledge/compiled/ontology.json
 ```
 
-That file is loaded by the CLI, HTTP API, MCP server, and library layer. The rest of
-`knowledge/` is the same curated content emitted as markdown concept files for agents
-that prefer browsing a file bundle.
-
-The offline brain currently contains:
-
-- 44 source documents
-- 27 resolved entities
-- 31 sourced claims
-- 15 graph relationships
-- 10 scoped metrics
-
-## Useful Commands
-
-```bash
-npm run typecheck
-npm run brain -- stats
-npm run brain -- find Maria
-npm run brain -- entity "Project Confluence"
-npm run brain -- claims "Project Confluence"
-npm run brain -- contradictions
-npm run brain -- org "Maria Santos"
-npm run brain -- neighbors "HX-LOY-487"
-npm run brain -- search "Brazil SMB NPS"
-npm run brain -- ask "why did Confluence slip?"
-```
-
-`brain ask` returns an evidence bundle: resolved entities, ranked supporting facts,
-and citations. If `ANTHROPIC_API_KEY` is set, it can also synthesize prose from that
-same evidence. Without a key, it still returns the evidence.
-
-## HTTP Endpoints
+The markdown knowledgebase is organized by concept type:
 
 ```text
-GET /stats
-GET /entity/:name
-GET /find?q=&kind=
-GET /claims/:subject?predicate=
-GET /contradictions
-GET /org/:person
-GET /neighbors/:entity?type=&dir=
-GET /metric/:name?scope=
-GET /search?q=
-GET /ask?q=
-POST /ask
+knowledge/people/
+knowledge/teams/
+knowledge/products/
+knowledge/projects/
+knowledge/customers/
+knowledge/concepts/
 ```
 
-Example:
-
-```bash
-curl "http://localhost:8787/entity/Maria%20Santos"
-```
-
-## Demo Coverage
-
-The checked-in brain is curated to exercise the difficult parts of messy company
-context:
-
-- Entity resolution: Maria Santos vs. Maria Silva, Daniel Tan vs. Tan Wei Ming, POS
-  vs. POS Self-Service.
-- Contradictions and staleness: public June Confluence messaging vs. the internal Q3
-  board timeline; Q3 vs. Q4 company-brain platform value.
-- Scoped metrics: Q1 revenue, Q2 pacing gap, NPS by segment, Brazil SMB ARR at risk.
-- Customer and product causal chains: Tap + Loyalty reconciliation defect, Açaí
-  Express risk, Cosmos Hotels churn, multi-property reporting blocker.
-- Org graph: reporting chains and ownership relationships.
-
-## Repository Layout
+Start with:
 
 ```text
-data/                         raw company corpus
-knowledge/compiled/           structured ontology loaded by code
-knowledge/{people,...}/       markdown concept bundle with citations
-src/query/                    query engine and evidence bundles
-src/interfaces/               CLI, HTTP, and MCP surfaces
-src/ingest/                   optional ingestion pipeline
-api/                          Vercel serverless entrypoint
-scripts/serve.ts              local HTTP server
+knowledge/index.md
 ```
 
-## Raw Corpus
+## What The Knowledgebase Demonstrates
 
-`data/` contains the original HelixPay snapshot:
+The knowledgebase is intentionally built around the hard parts of company context:
+
+- **Entity resolution** — Maria Santos vs. Maria Silva, Daniel Tan vs. Tan Wei Ming,
+  and HelixPay POS vs. POS Self-Service.
+- **Contradictions and stale information** — public June messaging for Project
+  Confluence vs. the internal/board Q3 timeline; Q3 vs. Q4 timing for company-brain
+  platform value.
+- **Scoped metrics** — Q1 revenue, Q2 pacing gap, NPS by segment, Brazil SMB ARR at
+  risk, affected merchants, and churn impact.
+- **Causal chains** — Tap + Loyalty reconciliation defect, Açaí Express risk,
+  Cosmos Hotels churn, and multi-property reporting as an enterprise blocker.
+- **Org and ownership context** — reporting lines, ownership, blockers, and
+  dependencies.
+
+Each concept file includes citations back to the original source documents.
+
+## Layout
+
+```text
+data/
+  Raw company corpus: docs, chats, emails, interviews, dashboards, PDFs, and images.
+
+knowledge/
+  Curated knowledgebase.
+
+knowledge/compiled/ontology.json
+  Machine-readable ontology containing documents, entities, claims, edges, and metrics.
+
+knowledge/index.md
+  Human/agent entrypoint for browsing the markdown knowledgebase.
+
+knowledge/log.md
+  Compilation log and superseded fact notes.
+```
+
+## Source Corpus
+
+The raw `data/` directory contains:
 
 ```text
 overview.md
@@ -140,19 +101,13 @@ email/
 code/
 ```
 
-It is intentionally messy: multiple formats, inconsistent naming, stale and fresh
-sources side by side, Portuguese and English content, and source contradictions.
+The corpus is deliberately realistic: multiple formats, inconsistent naming, mixed
+languages, stale documents beside fresher ones, informal Slack alongside board
+materials, and contradictions that should be preserved rather than flattened.
 
-## Optional Ingestion
+## Notes
 
-The demo does not require re-ingestion. `knowledge/` is checked in so it works from a
-fresh clone.
-
-The ingestion pipeline is still included for extension:
-
-```bash
-npm run ingest
-```
-
-That path uses cached or live structured extraction and is useful when adding more
-documents. For the shipped demo, use the checked-in `knowledge/` bundle.
+- All people, companies, and events are fictional.
+- The knowledgebase is checked in and usable as files.
+- No API key is required.
+- No build step is required.
