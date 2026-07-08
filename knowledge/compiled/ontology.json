@@ -1,0 +1,1953 @@
+{
+  "version": "0.1.0",
+  "builtAt": "2026-07-08T12:00:00.000Z",
+  "documents": [
+    {
+      "id": "doc:all-hands-2026-04-15",
+      "path": "data/all-hands-2026-04-15.md",
+      "format": "markdown",
+      "title": "All-Hands — April 15, 2026",
+      "asOf": "2026-04-15",
+      "authorityTier": 3,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "bd0e11ed2b7add20d1fe1fad25b65398f0bea80dd68737b75d7065f51ba851f1"
+    },
+    {
+      "id": "doc:board-deck-q1-2026",
+      "path": "data/board-deck-q1-2026.pdf",
+      "format": "pdf",
+      "title": "HelixPay",
+      "asOf": "2026-05-12",
+      "authorityTier": 5,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "620f207fc57a819622b205958d7ded957093e5817a8ee7812940f2fe7e77cd28",
+      "sensitivity": "board-confidential"
+    },
+    {
+      "id": "doc:board-update-2026-04-22",
+      "path": "data/board-update-2026-04-22.md",
+      "format": "markdown",
+      "title": "board-update-2026-04-22.md",
+      "asOf": null,
+      "authorityTier": 5,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "6972428a77c6fa7d6839d2c2d243627e4b678d3d38b2137bfeac6a5c5e98144d",
+      "sensitivity": "board-confidential"
+    },
+    {
+      "id": "doc:chat-eng-random-april",
+      "path": "data/chat/eng-random-april.md",
+      "format": "chat",
+      "title": "#eng-random — Slack export",
+      "asOf": "2026-04-08",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.6,
+      "contentHash": "a1a2e00463f942b6537bce7ef66e3e353aa614c8679a15c702a752e691afcae9",
+      "sensitivity": "internal-confidential"
+    },
+    {
+      "id": "doc:chat-exec-huddle-april-week3",
+      "path": "data/chat/exec-huddle-april-week3.md",
+      "format": "chat",
+      "title": "#exec-huddle — Slack export",
+      "asOf": "2026-04-13",
+      "authorityTier": 3,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "da552cd144337742aaf339a3beea6d3cd10a8c8e73323d3ff6c530d2f15d342c"
+    },
+    {
+      "id": "doc:chat-sales-floor-april",
+      "path": "data/chat/sales-floor-april.md",
+      "format": "chat",
+      "title": "#sales-floor — Slack export",
+      "asOf": "2026-04-13",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.6,
+      "contentHash": "091583bc2a1950075b4410c6ed70ea3c03f387748e8a5bfb988edc74e47531a3"
+    },
+    {
+      "id": "doc:code-contributors-analysis-q1-2026",
+      "path": "data/code/contributors-analysis-q1-2026.md",
+      "format": "markdown",
+      "title": "HelixPay Engineering — Contributor and Repository Analysis, Q1 2026",
+      "asOf": "2026-01-01",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "d3292c4168002b5c6a643d15e83ce4df335ba1e769e546ac6b83d34d964547e6"
+    },
+    {
+      "id": "doc:dashboards-april-2026-kpi-dashboard",
+      "path": "data/dashboards/april-2026-kpi-dashboard.html",
+      "format": "html",
+      "title": "HelixPay April 2026 KPI Dashboard — Internal",
+      "asOf": "2026-04-21",
+      "authorityTier": 4,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "50df3c14bb83e68aa0cf9ff48ee053ac122e854f9b71deadf401e8df1ef027e6"
+    },
+    {
+      "id": "doc:dashboards-q4-2025-kpi-dashboard",
+      "path": "data/dashboards/q4-2025-kpi-dashboard.html",
+      "format": "html",
+      "title": "HelixPay Q4 2025 KPI Dashboard — Internal",
+      "asOf": "2026-01-15",
+      "authorityTier": 4,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "84b815d589070982ef77080ff4a70253ddf21d275a8753c2937ff27290466661"
+    },
+    {
+      "id": "doc:dashboards-sales-pipeline-2026-04-21",
+      "path": "data/dashboards/sales-pipeline-2026-04-21.html",
+      "format": "html",
+      "title": "HelixPay Sales Pipeline — April 21 2026",
+      "asOf": "2026-04-21",
+      "authorityTier": 4,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "500738552becedefe5e45d21232efc7779286ea6f2f6efbdb5d62bb57387a532"
+    },
+    {
+      "id": "doc:email-cosmos-hotels-debrief",
+      "path": "data/email/cosmos-hotels-debrief.md",
+      "format": "markdown",
+      "title": "cosmos-hotels-debrief.md",
+      "asOf": null,
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "af9f41bcc8a350567802efa289e5bc9385c31dd7a0fea85f8e50b8570e5329f0"
+    },
+    {
+      "id": "doc:email-customer-acai-express-thread",
+      "path": "data/email/customer-acai-express-thread.md",
+      "format": "markdown",
+      "title": "customer-acai-express-thread.md",
+      "asOf": null,
+      "authorityTier": 2,
+      "language": "mixed",
+      "noiseLevel": 0.05,
+      "contentHash": "03a65ba152885746b40f1f7a14a96aafbae71bbf5e12a259c316131a4122c259"
+    },
+    {
+      "id": "doc:images-merchant-reconciliation-bug",
+      "path": "data/images/merchant-reconciliation-bug.jpeg",
+      "format": "image",
+      "title": "merchant-reconciliation-bug.jpeg",
+      "asOf": null,
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "476c981ac613142a5ddc0a9d46e75bf96feeddd3ebe92fd9943f3edfb9edec1b"
+    },
+    {
+      "id": "doc:images-nps-by-segment-q1-2026",
+      "path": "data/images/nps-by-segment-q1-2026.jpeg",
+      "format": "image",
+      "title": "nps-by-segment-q1-2026.jpeg",
+      "asOf": null,
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "16a02da53e89a84b8513893a491ac89262a2e159cb8577241afb818e7c6e257c"
+    },
+    {
+      "id": "doc:images-org-chart-snapshot",
+      "path": "data/images/org-chart-snapshot.jpeg",
+      "format": "image",
+      "title": "org-chart-snapshot.jpeg",
+      "asOf": null,
+      "authorityTier": 4,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "f4814bd85d3a13eef01c5cb1827af408ca9e76a037d6a7b0e42478b8a0cbef3b"
+    },
+    {
+      "id": "doc:images-revenue-trend-q1-2026",
+      "path": "data/images/revenue-trend-q1-2026.jpeg",
+      "format": "image",
+      "title": "revenue-trend-q1-2026.jpeg",
+      "asOf": null,
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "5617037e69b6f2a6c5b2fcbb576efc0be01e8469f2a0584b5cda286a5e80a0a2"
+    },
+    {
+      "id": "doc:interviews-cs-aiman-idris",
+      "path": "data/interviews/cs/Aiman_Idris.md",
+      "format": "markdown",
+      "title": "Interview: Aiman Idris",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "22a89d26767938f6a7716475ef16a99fd07f8be56c232d7f3560a1c954af21c3"
+    },
+    {
+      "id": "doc:interviews-customer-success-maria-santos",
+      "path": "data/interviews/customer_success/Maria_Santos.md",
+      "format": "markdown",
+      "title": "Interview: Maria Santos",
+      "asOf": "2026-04-12",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "1d671111bbaaff14ae2dd54f8ca6815296dbfcccdebdc55728aaa49ac4508cb8"
+    },
+    {
+      "id": "doc:interviews-customer-success-tom-holloway",
+      "path": "data/interviews/customer_success/Tom_Holloway.md",
+      "format": "markdown",
+      "title": "Interview: Tom Holloway",
+      "asOf": "2026-04-10",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "96054d48e337623ef7d49f59b32139ac148bd0dcfa7eee9123bdaa4c3c5ed368"
+    },
+    {
+      "id": "doc:interviews-engineering-ahmad-rashid",
+      "path": "data/interviews/engineering/Ahmad_Rashid.md",
+      "format": "markdown",
+      "title": "Interview: Ahmad Rashid",
+      "asOf": "2026-04-12",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "58be419b938e194935c6bf0a50cafe3417607394c08f7d6c1cc4759c6bae365b"
+    },
+    {
+      "id": "doc:interviews-engineering-camila-souza",
+      "path": "data/interviews/engineering/Camila_Souza.md",
+      "format": "markdown",
+      "title": "Interview: Camila Souza",
+      "asOf": "2026-04-11",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "511d70a7112b00345cf425648f1d71c49f02637e52bac3f233e8ef21a7e3b104"
+    },
+    {
+      "id": "doc:interviews-engineering-sara-wijaya",
+      "path": "data/interviews/engineering/Sara_Wijaya.md",
+      "format": "markdown",
+      "title": "Interview: Sara Wijaya",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "9c8011ab533aeef74f06cd2bbdb3c7ed1f6c5d7775e14e850a8914d30b63e4e8"
+    },
+    {
+      "id": "doc:interviews-engineering-vikram-patel",
+      "path": "data/interviews/engineering/Vikram_Patel.md",
+      "format": "markdown",
+      "title": "Interview: Vikram Patel",
+      "asOf": "2026-04-08",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "f77401e1a8ba75f997565673eef6b1a571c9b3e6c8b574472de1856505901747"
+    },
+    {
+      "id": "doc:interviews-finance-aisha-mahmud",
+      "path": "data/interviews/finance/Aisha_Mahmud.md",
+      "format": "markdown",
+      "title": "Interview: Aisha Mahmud",
+      "asOf": "2026-04-12",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "7d9f3d58a7d07bf3a9b39a6d2070acdaffd9b1499f3c68d6ee951cdfcb199758"
+    },
+    {
+      "id": "doc:interviews-it-jonas-lim",
+      "path": "data/interviews/it/Jonas_Lim.md",
+      "format": "markdown",
+      "title": "Interview: Jonas Lim",
+      "asOf": "2026-04-12",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "2d6c73b2142b650b985beed5d2946056dc43f535b9acd1941b8e8ce74221e6f0"
+    },
+    {
+      "id": "doc:interviews-leadership-arjun-kapoor",
+      "path": "data/interviews/leadership/Arjun_Kapoor.md",
+      "format": "markdown",
+      "title": "Interview: Arjun Kapoor",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "b31efb7c01e849217624f899adc0dcde043f1574ebca31dc148be7ac1ddaf197"
+    },
+    {
+      "id": "doc:interviews-leadership-daniel-tan",
+      "path": "data/interviews/leadership/Daniel_Tan.md",
+      "format": "markdown",
+      "title": "Interview: Daniel Tan",
+      "asOf": "2026-04-10",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "03a9e5bc0417d11d572864813adaaf491d124b5faf83013b96f9e5064344c1d2"
+    },
+    {
+      "id": "doc:interviews-leadership-marco-bianchi",
+      "path": "data/interviews/leadership/Marco_Bianchi.md",
+      "format": "markdown",
+      "title": "Interview: Marco Bianchi",
+      "asOf": "2026-04-11",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "3bc57d2c3cb038e3dfffd9a763b1e4256d12286527fa132bfa6d04453412832b"
+    },
+    {
+      "id": "doc:interviews-leadership-sofia-almeida",
+      "path": "data/interviews/leadership/Sofia_Almeida.md",
+      "format": "markdown",
+      "title": "Interview: Sofia Almeida",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "9257d07f31ae92a98ab3ba84e852a1d95b82bdf72cf7122f3065f1491f297773"
+    },
+    {
+      "id": "doc:interviews-marketing-fernanda-lima",
+      "path": "data/interviews/marketing/Fernanda_Lima.md",
+      "format": "markdown",
+      "title": "Interview: Fernanda Lima",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "3f6c2f113b6906587200cf98fd7b34939b6566d86372145d8880c9d87e4713ec"
+    },
+    {
+      "id": "doc:interviews-people-sarah-ng",
+      "path": "data/interviews/people/Sarah_Ng.md",
+      "format": "markdown",
+      "title": "Interview: Sarah Ng",
+      "asOf": "2026-04-10",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "21ed209a6c308ff951c62daf44bb4f66466042bd79d60f80f68107ea6f2ccc81"
+    },
+    {
+      "id": "doc:interviews-product-pos-self-service-hannah-park",
+      "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+      "format": "markdown",
+      "title": "Interview: Hannah Park",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "eff7358c63810bfd900af6c0f2d37d1012867121074351517f54856dbd265e64"
+    },
+    {
+      "id": "doc:interviews-product-pos-self-service-vinod-krishnan",
+      "path": "data/interviews/product__pos_self_service/Vinod_Krishnan.md",
+      "format": "markdown",
+      "title": "Interview: Vinod Krishnan",
+      "asOf": "2026-04-08",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "dec5bd3a75fb46a020286a61045e80428ebea68f56b1d416ac3cddb43e92df0f"
+    },
+    {
+      "id": "doc:interviews-product-pos-self-service-beatriz-oliveira",
+      "path": "data/interviews/product__pos_self_service/beatriz_oliveira.md",
+      "format": "markdown",
+      "title": "Interview: Beatriz Oliveira",
+      "asOf": "2026-04-10",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "f34d30a8187150caf6bcc01ad024511abd0331f0114543af15f453d0e66c21d1"
+    },
+    {
+      "id": "doc:interviews-sales-aisha-yusof",
+      "path": "data/interviews/sales/Aisha_Yusof.md",
+      "format": "markdown",
+      "title": "Interview: Aisha Yusof",
+      "asOf": "2026-04-09",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "fd7f59f5c0596c5430f7457ba003dc58cae971d4031779eba416d7d1bd21f480"
+    },
+    {
+      "id": "doc:interviews-sales-kenji-tanaka",
+      "path": "data/interviews/sales/Kenji_Tanaka.md",
+      "format": "markdown",
+      "title": "Interview: Kenji Tanaka",
+      "asOf": "2026-04-12",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "ead4ff5388e8ae89bc43cfede354b921a7b10cacfaed4b73aa5adac5823ffab8"
+    },
+    {
+      "id": "doc:interviews-sales-marcus-lee",
+      "path": "data/interviews/sales/Marcus_Lee.md",
+      "format": "markdown",
+      "title": "Interview: Marcus Lee",
+      "asOf": "2026-04-08",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "ea440119dd004089a461343c298c3ff9e3876853204c3578edea65a2d1d521d9"
+    },
+    {
+      "id": "doc:interviews-sales-priya-sharma",
+      "path": "data/interviews/sales/Priya_Sharma.md",
+      "format": "markdown",
+      "title": "Interview: Priya Sharma",
+      "asOf": "2026-04-11",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "9353d2f5e3055432e8d9ee817d3ef0ee201f98b3f4c274f8a34ba8a9c9b70743"
+    },
+    {
+      "id": "doc:interviews-sales-joao-pereira",
+      "path": "data/interviews/sales/joao_pereira.md",
+      "format": "markdown",
+      "title": "Interview: João Pereira",
+      "asOf": "2026-04-11",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "7c47c5db1a9d28a100368dc416c2578ac50c4f182227f2f3021b5d9c583e561d"
+    },
+    {
+      "id": "doc:interviews-sales-maria-silva",
+      "path": "data/interviews/sales/maria-silva.md",
+      "format": "markdown",
+      "title": "Interview: Maria Silva",
+      "asOf": "2026-04-10",
+      "authorityTier": 2,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "63f0cc79f7013bc0599094c94470502616dd60e1eb4c71a54a927a1c003498bf"
+    },
+    {
+      "id": "doc:org-chart",
+      "path": "data/org-chart.md",
+      "format": "markdown",
+      "title": "HelixPay org chart",
+      "asOf": "2026-04-15",
+      "authorityTier": 4,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "94c2311d195ce9836e24c19374ed175b14a15bde9a90a5ec3e74e3ad216dbcc8"
+    },
+    {
+      "id": "doc:overview",
+      "path": "data/overview.md",
+      "format": "markdown",
+      "title": "HelixPay — Orientation note",
+      "asOf": "2026-04-22",
+      "authorityTier": 3,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "df4aec9b3f87d98751c1cbdf7f520344171743faea3d1f27d18ae0cdcdd8a270"
+    },
+    {
+      "id": "doc:q1-2026-results",
+      "path": "data/q1-2026-results.pdf",
+      "format": "pdf",
+      "title": "HelixPay - Q1 2026 Results",
+      "asOf": "2026-01-01",
+      "authorityTier": 6,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "fe686f129bc5d231be1b031fc44a52d20e6fee772816c272be9ccb0b451ecfb8",
+      "sensitivity": "internal-confidential"
+    },
+    {
+      "id": "doc:weekly-review-2026-04-21",
+      "path": "data/weekly-review-2026-04-21.md",
+      "format": "markdown",
+      "title": "Weekly Business Review — April 21, 2026",
+      "asOf": "2026-04-21",
+      "authorityTier": 4,
+      "language": "en",
+      "noiseLevel": 0.05,
+      "contentHash": "f242306e0abc1ccb9b699f4619aab5f8270d5f5dc375aa5b60c9dff06a4aac34"
+    }
+  ],
+  "entities": [
+    {
+      "id": "person:wei-chen",
+      "kind": "person",
+      "canonicalName": "Wei Chen",
+      "aliases": [],
+      "attributes": {
+        "role": "CEO, Co-founder",
+        "location": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L9-L17"
+        }
+      ]
+    },
+    {
+      "id": "person:priya-raman",
+      "kind": "person",
+      "canonicalName": "Priya Raman",
+      "aliases": [],
+      "attributes": {
+        "role": "COO",
+        "location": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L11-L13"
+        },
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L44-L48"
+        }
+      ]
+    },
+    {
+      "id": "person:daniel-tan",
+      "kind": "person",
+      "canonicalName": "Daniel Tan",
+      "aliases": [],
+      "attributes": {
+        "role": "VP Engineering",
+        "location": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L19-L22"
+        }
+      ],
+      "distinctFrom": [
+        "person:tan-wei-ming"
+      ]
+    },
+    {
+      "id": "person:tan-wei-ming",
+      "kind": "person",
+      "canonicalName": "Tan Wei Ming",
+      "aliases": [],
+      "attributes": {
+        "role": "Backend Engineer",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L30-L36"
+        }
+      ],
+      "distinctFrom": [
+        "person:daniel-tan"
+      ]
+    },
+    {
+      "id": "person:maria-santos",
+      "kind": "person",
+      "canonicalName": "Maria Santos",
+      "aliases": [],
+      "attributes": {
+        "role": "Head of Customer Success, Brasil",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L71-L82"
+        },
+        {
+          "documentId": "doc:interviews-customer-success-maria-santos",
+          "path": "data/interviews/customer_success/Maria_Santos.md",
+          "locator": "L16-L23"
+        }
+      ],
+      "distinctFrom": [
+        "person:maria-silva"
+      ]
+    },
+    {
+      "id": "person:maria-silva",
+      "kind": "person",
+      "canonicalName": "Maria Silva",
+      "aliases": [],
+      "attributes": {
+        "role": "Head of Sales, Brasil",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L61-L66"
+        },
+        {
+          "documentId": "doc:interviews-customer-success-maria-santos",
+          "path": "data/interviews/customer_success/Maria_Santos.md",
+          "locator": "L16-L19"
+        }
+      ],
+      "distinctFrom": [
+        "person:maria-santos"
+      ]
+    },
+    {
+      "id": "person:marco-bianchi",
+      "kind": "person",
+      "canonicalName": "Marco Bianchi",
+      "aliases": [],
+      "attributes": {
+        "role": "VP Customer Success",
+        "location": "Singapore / Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L71-L78"
+        }
+      ]
+    },
+    {
+      "id": "person:tom-holloway",
+      "kind": "person",
+      "canonicalName": "Tom Holloway",
+      "aliases": [],
+      "attributes": {
+        "role": "CSM Lead, SEA",
+        "location": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L73-L76"
+        },
+        {
+          "documentId": "doc:interviews-customer-success-tom-holloway",
+          "path": "data/interviews/customer_success/Tom_Holloway.md",
+          "locator": "L16-L19"
+        }
+      ]
+    },
+    {
+      "id": "person:sofia-almeida",
+      "kind": "person",
+      "canonicalName": "Sofia Almeida",
+      "aliases": [],
+      "attributes": {
+        "role": "CRO / Head of Sales",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L11-L16"
+        }
+      ]
+    },
+    {
+      "id": "person:hannah-park",
+      "kind": "person",
+      "canonicalName": "Hannah Park",
+      "aliases": [],
+      "attributes": {
+        "role": "VP Product",
+        "location": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L38-L46"
+        },
+        {
+          "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+          "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+          "locator": "L16-L19"
+        }
+      ]
+    },
+    {
+      "id": "person:sara-wijaya",
+      "kind": "person",
+      "canonicalName": "Sara Wijaya",
+      "aliases": [],
+      "attributes": {
+        "role": "Backend Lead, Core",
+        "location": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L21-L23"
+        },
+        {
+          "documentId": "doc:interviews-engineering-sara-wijaya",
+          "path": "data/interviews/engineering/Sara_Wijaya.md",
+          "locator": "L16-L19"
+        }
+      ]
+    },
+    {
+      "id": "person:camila-souza",
+      "kind": "person",
+      "canonicalName": "Camila Souza",
+      "aliases": [],
+      "attributes": {
+        "role": "Senior Backend, payments module",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L30-L32"
+        }
+      ]
+    },
+    {
+      "id": "person:beatriz-oliveira",
+      "kind": "person",
+      "canonicalName": "Beatriz Oliveira",
+      "aliases": [],
+      "attributes": {
+        "role": "Product Lead, Brasil",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L42-L46"
+        }
+      ]
+    },
+    {
+      "id": "team:helixpay",
+      "kind": "team",
+      "canonicalName": "HelixPay",
+      "aliases": [],
+      "attributes": {
+        "industry": "B2B payments",
+        "hq": "Singapore"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L7-L12"
+        }
+      ]
+    },
+    {
+      "id": "team:helixpay-brasil",
+      "kind": "team",
+      "canonicalName": "HelixPay Brasil",
+      "aliases": [
+        "HPB",
+        "Helix Brasil",
+        "Brasil subsidiary"
+      ],
+      "attributes": {
+        "region": "Brazil",
+        "location": "Sao Paulo"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L7-L12"
+        }
+      ]
+    },
+    {
+      "id": "team:customer-success-brasil",
+      "kind": "team",
+      "canonicalName": "Customer Success Brasil",
+      "aliases": [
+        "Brasil CS"
+      ],
+      "attributes": {
+        "department": "Customer Success",
+        "region": "Brazil"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:interviews-customer-success-maria-santos",
+          "path": "data/interviews/customer_success/Maria_Santos.md",
+          "locator": "L20-L23"
+        }
+      ]
+    },
+    {
+      "id": "product:helixpay-core",
+      "kind": "product",
+      "canonicalName": "HelixPay Core",
+      "aliases": [
+        "Core"
+      ],
+      "attributes": {},
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L15-L21"
+        }
+      ]
+    },
+    {
+      "id": "product:helixpay-pos",
+      "kind": "product",
+      "canonicalName": "HelixPay POS",
+      "aliases": [
+        "POS"
+      ],
+      "attributes": {},
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L17-L21"
+        }
+      ],
+      "distinctFrom": [
+        "product:helixpay-pos-self-service"
+      ]
+    },
+    {
+      "id": "product:helixpay-pos-self-service",
+      "kind": "product",
+      "canonicalName": "HelixPay POS Self-Service",
+      "aliases": [
+        "POS Self-Service",
+        "POS SS",
+        "Self-Serve"
+      ],
+      "attributes": {},
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L20-L21"
+        }
+      ],
+      "distinctFrom": [
+        "product:helixpay-pos"
+      ]
+    },
+    {
+      "id": "product:helixpay-tap",
+      "kind": "product",
+      "canonicalName": "HelixPay Tap",
+      "aliases": [
+        "Tap"
+      ],
+      "attributes": {},
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L21-L21"
+        }
+      ]
+    },
+    {
+      "id": "product:helixpay-loyalty",
+      "kind": "product",
+      "canonicalName": "HelixPay Loyalty",
+      "aliases": [
+        "Loyalty"
+      ],
+      "attributes": {},
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L19-L20"
+        }
+      ]
+    },
+    {
+      "id": "project:project-confluence",
+      "kind": "project",
+      "canonicalName": "Project Confluence",
+      "aliases": [
+        "Confluence"
+      ],
+      "attributes": {
+        "owner": "Daniel Tan",
+        "type": "engineering platform unification"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L25-L31"
+        },
+        {
+          "documentId": "doc:weekly-review-2026-04-21",
+          "path": "data/weekly-review-2026-04-21.md",
+          "locator": "L29-L40"
+        }
+      ]
+    },
+    {
+      "id": "project:company-brain",
+      "kind": "project",
+      "canonicalName": "Company Brain",
+      "aliases": [
+        "company-brain engagement",
+        "AI transformation"
+      ],
+      "attributes": {
+        "owner": "Priya Raman",
+        "type": "ontology and retrieval for internal agents"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:overview",
+          "path": "data/overview.md",
+          "locator": "L44-L48"
+        },
+        {
+          "documentId": "doc:all-hands-2026-04-15",
+          "path": "data/all-hands-2026-04-15.md",
+          "locator": "L47-L53"
+        }
+      ]
+    },
+    {
+      "id": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "kind": "project",
+      "canonicalName": "HX-LOY-487 Tap + Loyalty reconciliation bug",
+      "aliases": [
+        "HX-LOY-487",
+        "Tap-Loyalty bug",
+        "Tap + Loyalty reconciliation defect"
+      ],
+      "attributes": {
+        "status": "known customer-visible defect",
+        "region": "Brazil"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L56-L68"
+        },
+        {
+          "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+          "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+          "locator": "L38-L45"
+        }
+      ]
+    },
+    {
+      "id": "project:multi-property-reporting",
+      "kind": "project",
+      "canonicalName": "Multi-property reporting",
+      "aliases": [
+        "consolidated reporting",
+        "property-tree reporting"
+      ],
+      "attributes": {
+        "segment": "SEA hospitality",
+        "status": "enterprise blocker"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:email-cosmos-hotels-debrief",
+          "path": "data/email/cosmos-hotels-debrief.md",
+          "locator": "L15-L26"
+        },
+        {
+          "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+          "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+          "locator": "L30-L33"
+        }
+      ]
+    },
+    {
+      "id": "customer:cosmos-hotels",
+      "kind": "customer",
+      "canonicalName": "Cosmos Hotels",
+      "aliases": [],
+      "attributes": {
+        "segment": "SEA hospitality",
+        "status": "churned Q1 2026"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:email-cosmos-hotels-debrief",
+          "path": "data/email/cosmos-hotels-debrief.md",
+          "locator": "L9-L12"
+        }
+      ]
+    },
+    {
+      "id": "customer:acai-express-sp",
+      "kind": "customer",
+      "canonicalName": "Acai Express SP",
+      "aliases": [
+        "Acaí Express SP",
+        "Açaí Express SP"
+      ],
+      "attributes": {
+        "segment": "Brazil SMB",
+        "status": "at risk"
+      },
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L18-L42"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:e67c364bb16c",
+      "subjectId": "team:helixpay",
+      "predicate": "description",
+      "value": "B2B payments company founded in Singapore in 2018, with SEA and Brazil businesses",
+      "valueType": "string",
+      "observedAt": "2026-04-22",
+      "validAsOf": "2026-04-22",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:overview",
+        "path": "data/overview.md",
+        "locator": "L7-L12"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:877202e4c350",
+      "subjectId": "team:helixpay",
+      "predicate": "headcount",
+      "value": "around 275 people; org chart export shows 274",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 4,
+      "provenance": {
+        "documentId": "doc:org-chart",
+        "path": "data/org-chart.md",
+        "locator": "L1-L5"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:cf72a6830073",
+      "subjectId": "team:helixpay",
+      "predicate": "runway",
+      "value": "18 months at current burn",
+      "valueType": "string",
+      "observedAt": "2026-04-22",
+      "validAsOf": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L17-L22"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:346506ae331d",
+      "subjectId": "project:company-brain",
+      "predicate": "purpose",
+      "value": "one ontology shared by sales-prep bot, exec briefing bot, and support copilot",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L47-L53"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:8efdcfa062b2",
+      "subjectId": "project:company-brain",
+      "predicate": "platform_value_timing",
+      "value": "Q3",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L39-L49"
+      },
+      "confidence": 0.95,
+      "supersededBy": "claim:2875c6f71cbb",
+      "contradicts": [
+        "claim:2875c6f71cbb"
+      ]
+    },
+    {
+      "id": "claim:2875c6f71cbb",
+      "subjectId": "project:company-brain",
+      "predicate": "platform_value_timing",
+      "value": "Q4",
+      "valueType": "string",
+      "observedAt": "2026-04-22",
+      "validAsOf": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L11-L16"
+      },
+      "confidence": 0.95,
+      "contradicts": [
+        "claim:8efdcfa062b2"
+      ]
+    },
+    {
+      "id": "claim:fb1d6336bd1f",
+      "subjectId": "project:project-confluence",
+      "predicate": "public_timeline",
+      "value": "End of June 2026 is the stated company-facing plan",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L37-L41"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:906dcfcac6a1",
+      "subjectId": "project:project-confluence",
+      "predicate": "current_timeline",
+      "value": "End of June 2026",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L37-L41"
+      },
+      "confidence": 0.95,
+      "supersededBy": "claim:d3764aa76f97",
+      "contradicts": [
+        "claim:d3764aa76f97"
+      ]
+    },
+    {
+      "id": "claim:d3764aa76f97",
+      "subjectId": "project:project-confluence",
+      "predicate": "current_timeline",
+      "value": "End of Q3 2026 / September 30 baseline",
+      "valueType": "string",
+      "observedAt": "2026-04-22",
+      "validAsOf": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L11-L16"
+      },
+      "confidence": 0.95,
+      "contradicts": [
+        "claim:906dcfcac6a1"
+      ]
+    },
+    {
+      "id": "claim:ccc215aa6e4e",
+      "subjectId": "project:project-confluence",
+      "predicate": "realistic_ga",
+      "value": "late August to mid September; Daniel would commit to September 30",
+      "valueType": "string",
+      "observedAt": "2026-04-21",
+      "validAsOf": "2026-04-21",
+      "authorityTier": 4,
+      "provenance": {
+        "documentId": "doc:weekly-review-2026-04-21",
+        "path": "data/weekly-review-2026-04-21.md",
+        "locator": "L29-L40"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:68169a2e94c5",
+      "subjectId": "project:project-confluence",
+      "predicate": "blocker",
+      "value": "merchant ID schema migration and dual-write reconciliation long tail",
+      "valueType": "string",
+      "observedAt": "2026-04-22",
+      "validAsOf": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L11-L15"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:f61ad810a248",
+      "subjectId": "project:project-confluence",
+      "predicate": "dual_write_match",
+      "value": "99.6% match; 100% needed before cutover",
+      "valueType": "string",
+      "observedAt": "2026-04-22",
+      "validAsOf": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L11-L15"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:ae8858b96cc8",
+      "subjectId": "project:project-confluence",
+      "predicate": "engineering_read",
+      "value": "September if no new edge cases; public position remains June until re-baseline",
+      "valueType": "string",
+      "observedAt": "2026-04-09",
+      "validAsOf": "2026-04-09",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-engineering-sara-wijaya",
+        "path": "data/interviews/engineering/Sara_Wijaya.md",
+        "locator": "L38-L44"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:e876540cefef",
+      "subjectId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "predicate": "impact",
+      "value": "~280 Brazil merchants see overstated Net totals when Tap and Loyalty are both enabled",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-customer-acai-express-thread",
+        "path": "data/email/customer-acai-express-thread.md",
+        "locator": "L56-L68"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:d7bdf02ce399",
+      "subjectId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "predicate": "root_cause",
+      "value": "Loyalty references merchants differently in legacy Brazil schema versus the unified schema",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-customer-acai-express-thread",
+        "path": "data/email/customer-acai-express-thread.md",
+        "locator": "L73-L85"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:af24610e07e9",
+      "subjectId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "predicate": "schedule_tradeoff",
+      "value": "Freeing Camila for a two-week hotfix pushes schema migration by about three weeks",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-customer-acai-express-thread",
+        "path": "data/email/customer-acai-express-thread.md",
+        "locator": "L91-L105"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:2494834a79b3",
+      "subjectId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "predicate": "customer_risk",
+      "value": "If held until Confluence GA, likely loses 2-3 of 14 at-risk Brazil accounts",
+      "valueType": "string",
+      "observedAt": "2026-04-16",
+      "validAsOf": "2026-04-16",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-customer-acai-express-thread",
+        "path": "data/email/customer-acai-express-thread.md",
+        "locator": "L120-L124"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:e6e1a8d2cd55",
+      "subjectId": "person:maria-santos",
+      "predicate": "role",
+      "value": "Head of Customer Success, Brasil",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 4,
+      "provenance": {
+        "documentId": "doc:org-chart",
+        "path": "data/org-chart.md",
+        "locator": "L71-L82"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:48e7b4ce68b0",
+      "subjectId": "person:maria-santos",
+      "predicate": "not_same_as",
+      "value": "person:maria-silva",
+      "valueType": "entity_ref",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 4,
+      "provenance": {
+        "documentId": "doc:org-chart",
+        "path": "data/org-chart.md",
+        "locator": "L81-L82"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:115eecb75761",
+      "subjectId": "person:maria-silva",
+      "predicate": "role",
+      "value": "Head of Sales, Brasil",
+      "valueType": "string",
+      "observedAt": "2026-04-15",
+      "validAsOf": "2026-04-15",
+      "authorityTier": 4,
+      "provenance": {
+        "documentId": "doc:org-chart",
+        "path": "data/org-chart.md",
+        "locator": "L61-L66"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:ef5d9a0fcd18",
+      "subjectId": "person:tom-holloway",
+      "predicate": "nps_warning",
+      "value": "SEA enterprise NPS 62 is real but not the whole company; aggregate is 47 and Brazil SMB is 31",
+      "valueType": "string",
+      "observedAt": "2026-04-10",
+      "validAsOf": "2026-04-10",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-customer-success-tom-holloway",
+        "path": "data/interviews/customer_success/Tom_Holloway.md",
+        "locator": "L26-L29"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:00d2cd0f81f0",
+      "subjectId": "person:maria-santos",
+      "predicate": "at_risk_book",
+      "value": "14 tier-two SMB accounts under save-plan; 8 active interventions and 6 in monitoring",
+      "valueType": "string",
+      "observedAt": "2026-04-12",
+      "validAsOf": "2026-04-12",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-customer-success-maria-santos",
+        "path": "data/interviews/customer_success/Maria_Santos.md",
+        "locator": "L30-L33"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:fc3d4fa02ed1",
+      "subjectId": "person:maria-santos",
+      "predicate": "support_response_time_issue",
+      "value": "Brazil misses response-time targets on all three tiers",
+      "valueType": "string",
+      "observedAt": "2026-04-12",
+      "validAsOf": "2026-04-12",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-customer-success-maria-santos",
+        "path": "data/interviews/customer_success/Maria_Santos.md",
+        "locator": "L34-L37"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:9d5ae3b4bbf5",
+      "subjectId": "person:maria-santos",
+      "predicate": "bilingual_requirement",
+      "value": "Brazil company-brain work must handle Portuguese merchant verbatims and internal Slack",
+      "valueType": "string",
+      "observedAt": "2026-04-12",
+      "validAsOf": "2026-04-12",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-customer-success-maria-santos",
+        "path": "data/interviews/customer_success/Maria_Santos.md",
+        "locator": "L92-L94"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:8618589ce1ad",
+      "subjectId": "person:hannah-park",
+      "predicate": "product_capacity_issue",
+      "value": "Almost every meaningful roadmap item is gated on Confluence",
+      "valueType": "string",
+      "observedAt": "2026-04-09",
+      "validAsOf": "2026-04-09",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+        "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+        "locator": "L66-L68"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:961387e58e6c",
+      "subjectId": "project:multi-property-reporting",
+      "predicate": "status",
+      "value": "Number-one enterprise blocker for SEA hospitality",
+      "valueType": "string",
+      "observedAt": "2026-03-14",
+      "validAsOf": "2026-03-14",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-cosmos-hotels-debrief",
+        "path": "data/email/cosmos-hotels-debrief.md",
+        "locator": "L28-L47"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:1b75a5c98b39",
+      "subjectId": "project:multi-property-reporting",
+      "predicate": "blocked_by",
+      "value": "Merchant data model changes are deferred until merchant ID schema migration is done",
+      "valueType": "string",
+      "observedAt": "2026-04-09",
+      "validAsOf": "2026-04-09",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+        "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+        "locator": "L30-L33"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:a04f135a3851",
+      "subjectId": "customer:cosmos-hotels",
+      "predicate": "churn_reason",
+      "value": "Lost on product, not price: missing multi-property reporting",
+      "valueType": "string",
+      "observedAt": "2026-03-14",
+      "validAsOf": "2026-03-14",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-cosmos-hotels-debrief",
+        "path": "data/email/cosmos-hotels-debrief.md",
+        "locator": "L15-L26"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:c8a780ab4592",
+      "subjectId": "customer:cosmos-hotels",
+      "predicate": "arr_loss",
+      "value": "SGD 120K ARR; renewal would have been SGD 165K",
+      "valueType": "string",
+      "observedAt": "2026-03-14",
+      "validAsOf": "2026-03-14",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-cosmos-hotels-debrief",
+        "path": "data/email/cosmos-hotels-debrief.md",
+        "locator": "L9-L12"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:6f3fbde77a84",
+      "subjectId": "customer:acai-express-sp",
+      "predicate": "issue",
+      "value": "March reconciliation report overstated Net by R$2,140, matching Loyalty redemptions counted twice",
+      "valueType": "string",
+      "observedAt": "2026-04-14",
+      "validAsOf": "2026-04-14",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-customer-acai-express-thread",
+        "path": "data/email/customer-acai-express-thread.md",
+        "locator": "L23-L42"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "claim:03c3f7838a3d",
+      "subjectId": "product:helixpay-pos-self-service",
+      "predicate": "status",
+      "value": "340 active kiosks versus 600 target by end of Q1",
+      "valueType": "string",
+      "observedAt": "2026-04-09",
+      "validAsOf": "2026-04-09",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+        "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+        "locator": "L46-L49"
+      },
+      "confidence": 0.95
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge:666d315c0227",
+      "fromId": "person:priya-raman",
+      "type": "reports_to",
+      "toId": "person:wei-chen",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L11-L13"
+        }
+      ]
+    },
+    {
+      "id": "edge:e3f44495ef99",
+      "fromId": "person:daniel-tan",
+      "type": "reports_to",
+      "toId": "person:wei-chen",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L19-L22"
+        }
+      ]
+    },
+    {
+      "id": "edge:a1fb24a1337f",
+      "fromId": "person:maria-santos",
+      "type": "reports_to",
+      "toId": "person:marco-bianchi",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L71-L78"
+        }
+      ]
+    },
+    {
+      "id": "edge:ec34af1b31c5",
+      "fromId": "person:maria-silva",
+      "type": "reports_to",
+      "toId": "person:sofia-almeida",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L61-L66"
+        }
+      ]
+    },
+    {
+      "id": "edge:1223bb88caab",
+      "fromId": "person:tom-holloway",
+      "type": "reports_to",
+      "toId": "person:marco-bianchi",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L71-L76"
+        }
+      ]
+    },
+    {
+      "id": "edge:896545d72a3d",
+      "fromId": "person:hannah-park",
+      "type": "reports_to",
+      "toId": "person:priya-raman",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L38-L46"
+        }
+      ]
+    },
+    {
+      "id": "edge:726b92a88817",
+      "fromId": "person:sara-wijaya",
+      "type": "reports_to",
+      "toId": "person:daniel-tan",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L21-L23"
+        }
+      ]
+    },
+    {
+      "id": "edge:4395e5d44cbf",
+      "fromId": "person:camila-souza",
+      "type": "reports_to",
+      "toId": "person:daniel-tan",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 4,
+      "provenance": [
+        {
+          "documentId": "doc:org-chart",
+          "path": "data/org-chart.md",
+          "locator": "L30-L36"
+        }
+      ]
+    },
+    {
+      "id": "edge:12b239e8aac4",
+      "fromId": "project:project-confluence",
+      "type": "blocked_by",
+      "toId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L91-L105"
+        }
+      ]
+    },
+    {
+      "id": "edge:bcb94f513716",
+      "fromId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "type": "blocked_by",
+      "toId": "project:project-confluence",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L73-L85"
+        }
+      ]
+    },
+    {
+      "id": "edge:236bae7d71e8",
+      "fromId": "project:multi-property-reporting",
+      "type": "blocked_by",
+      "toId": "project:project-confluence",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:interviews-product-pos-self-service-hannah-park",
+          "path": "data/interviews/product__pos_self_service/Hannah_Park.md",
+          "locator": "L30-L33"
+        }
+      ]
+    },
+    {
+      "id": "edge:016eea4c8485",
+      "fromId": "customer:cosmos-hotels",
+      "type": "churned_from",
+      "toId": "team:helixpay",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:email-cosmos-hotels-debrief",
+          "path": "data/email/cosmos-hotels-debrief.md",
+          "locator": "L9-L12"
+        }
+      ]
+    },
+    {
+      "id": "edge:6fffd23ce1f6",
+      "fromId": "customer:acai-express-sp",
+      "type": "at_risk",
+      "toId": "team:helixpay",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L23-L42"
+        }
+      ]
+    },
+    {
+      "id": "edge:293d1d4ebdbd",
+      "fromId": "product:helixpay-tap",
+      "type": "works_on",
+      "toId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L56-L68"
+        }
+      ]
+    },
+    {
+      "id": "edge:d17f2206fdb6",
+      "fromId": "product:helixpay-loyalty",
+      "type": "works_on",
+      "toId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "validFrom": null,
+      "validTo": null,
+      "authorityTier": 2,
+      "provenance": [
+        {
+          "documentId": "doc:email-customer-acai-express-thread",
+          "path": "data/email/customer-acai-express-thread.md",
+          "locator": "L56-L68"
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "metric:863778675cf3",
+      "name": "revenue",
+      "scope": "company",
+      "value": 14.2,
+      "unit": "SGD_millions",
+      "currency": "SGD",
+      "period": "Q1-2026",
+      "plan": 16,
+      "observedAt": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L17-L21"
+      }
+    },
+    {
+      "id": "metric:e2fbf85ef7cd",
+      "name": "q2_revenue_pace_gap",
+      "scope": "company",
+      "value": 26,
+      "unit": "percent_behind_plan",
+      "period": "Q2-2026",
+      "observedAt": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L17-L21"
+      }
+    },
+    {
+      "id": "metric:55f118e43c53",
+      "name": "net_new_merchants",
+      "scope": "company",
+      "value": 412,
+      "unit": "count",
+      "period": "Q1-2026",
+      "plan": 380,
+      "observedAt": "2026-04-21",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L15-L18"
+      }
+    },
+    {
+      "id": "metric:0192b84ad97e",
+      "name": "burn",
+      "scope": "company",
+      "value": 1.8,
+      "unit": "SGD_millions_per_month",
+      "currency": "SGD",
+      "period": "Q1-2026",
+      "observedAt": "2026-04-21",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L15-L16"
+      }
+    },
+    {
+      "id": "metric:7c146b1a0d34",
+      "name": "nps",
+      "scope": "SEA enterprise",
+      "value": 62,
+      "unit": "points",
+      "period": "Q1-2026",
+      "observedAt": "2026-04-21",
+      "authorityTier": 3,
+      "provenance": {
+        "documentId": "doc:all-hands-2026-04-15",
+        "path": "data/all-hands-2026-04-15.md",
+        "locator": "L21-L31"
+      }
+    },
+    {
+      "id": "metric:eee8ad50c086",
+      "name": "nps",
+      "scope": "aggregate",
+      "value": 47,
+      "unit": "points",
+      "period": "Q1-2026",
+      "observedAt": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L23-L28"
+      }
+    },
+    {
+      "id": "metric:c59273fc11be",
+      "name": "nps",
+      "scope": "Brasil SMB",
+      "value": 31,
+      "unit": "points",
+      "period": "Q1-2026",
+      "observedAt": "2026-04-22",
+      "authorityTier": 5,
+      "provenance": {
+        "documentId": "doc:board-update-2026-04-22",
+        "path": "data/board-update-2026-04-22.md",
+        "locator": "L23-L28"
+      }
+    },
+    {
+      "id": "metric:d4274390c2f2",
+      "name": "brasil_smb_at_risk_arr",
+      "subjectId": "team:customer-success-brasil",
+      "value": 1.1,
+      "unit": "BRL_millions",
+      "currency": "BRL",
+      "period": "2026-04",
+      "observedAt": "2026-04-21",
+      "authorityTier": 4,
+      "provenance": {
+        "documentId": "doc:weekly-review-2026-04-21",
+        "path": "data/weekly-review-2026-04-21.md",
+        "locator": "L59-L63"
+      }
+    },
+    {
+      "id": "metric:cd4ee9376e5e",
+      "name": "affected_merchants",
+      "subjectId": "project:hx-loy-487-tap-loyalty-reconciliation-bug",
+      "value": 280,
+      "unit": "count",
+      "period": "2026-04",
+      "observedAt": "2026-04-21",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-customer-acai-express-thread",
+        "path": "data/email/customer-acai-express-thread.md",
+        "locator": "L56-L68"
+      }
+    },
+    {
+      "id": "metric:a2da66e7fdbc",
+      "name": "cosmos_arr_loss",
+      "subjectId": "customer:cosmos-hotels",
+      "value": 120,
+      "unit": "SGD_thousands",
+      "currency": "SGD",
+      "period": "Q1-2026",
+      "observedAt": "2026-04-21",
+      "authorityTier": 2,
+      "provenance": {
+        "documentId": "doc:email-cosmos-hotels-debrief",
+        "path": "data/email/cosmos-hotels-debrief.md",
+        "locator": "L9-L12"
+      }
+    }
+  ]
+}

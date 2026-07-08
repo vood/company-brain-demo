@@ -5,3 +5,11 @@ __pycache__/
 .venv/
 node_modules/
 .omc/
+
+# Build output / local
+.next/
+.vercel/
+dist/
+*.tsbuildinfo
+.env
+.env.local
