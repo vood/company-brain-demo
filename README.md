@@ -8,6 +8,10 @@ It has two parts:
 - `data/` — the original messy company context dump.
 - `knowledge/` — a curated, agent-readable knowledgebase compiled from that dump.
 
+An additional self-contained [Data Analytics MCP UI demo](examples/data-analytics-demo/README.md)
+shows how Codex can turn synthetic product-growth data into an interactive,
+source-backed report with KPI cards, charts, and a sortable evidence table.
+
 There is no app server, API, package install, or runtime required. The deliverable is
 the knowledgebase itself.
 
@@ -79,6 +83,9 @@ knowledge/index.md
 
 knowledge/log.md
   Compilation log and superseded fact notes.
+
+examples/data-analytics-demo/
+  Synthetic Data Analytics MCP report, executed notebook, and reproducible artifact builder.
 ```
 
 ## Source Corpus
