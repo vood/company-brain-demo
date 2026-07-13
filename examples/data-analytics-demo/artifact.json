@@ -1,0 +1,867 @@
+{
+  "surface": "report",
+  "manifest": {
+    "version": 1,
+    "surface": "report",
+    "title": "Synthetic Growth Channel Review",
+    "description": "Interactive Data Analytics MCP report demo using synthetic product-growth data.",
+    "generatedAt": "2026-07-13T10:45:00Z",
+    "cards": [
+      {
+        "id": "weekly_signups",
+        "dataset": "summary",
+        "sourceId": "synthetic_growth_sql",
+        "description": "Total signups in the latest complete week.",
+        "metrics": [
+          {
+            "label": "Weekly signups",
+            "field": "signups",
+            "format": "number"
+          },
+          {
+            "label": "vs. Apr 6",
+            "field": "signup_growth",
+            "format": "percent",
+            "signed": true
+          }
+        ]
+      },
+      {
+        "id": "weekly_revenue",
+        "dataset": "summary",
+        "sourceId": "synthetic_growth_sql",
+        "description": "Revenue in the latest complete week.",
+        "metrics": [
+          {
+            "label": "Weekly revenue",
+            "field": "revenue_usd",
+            "format": "currency"
+          },
+          {
+            "label": "vs. Apr 6",
+            "field": "revenue_growth",
+            "format": "percent",
+            "signed": true
+          }
+        ]
+      },
+      {
+        "id": "support_burden",
+        "dataset": "summary",
+        "sourceId": "synthetic_growth_sql",
+        "description": "Support tickets generated per 100 signups in the latest week.",
+        "metrics": [
+          {
+            "label": "Tickets / 100 signups",
+            "field": "tickets_per_100_signups",
+            "format": "number"
+          },
+          {
+            "label": "change vs. Apr 6",
+            "field": "ticket_rate_change_per_100",
+            "format": "number",
+            "signed": true
+          }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "channel_revenue_growth",
+        "title": "First-to-last-week revenue growth by channel",
+        "subtitle": "Partners and Referral grew fastest; Paid Search moved in the opposite direction.",
+        "type": "bar",
+        "dataset": "channel_growth",
+        "sourceId": "synthetic_growth_sql",
+        "encodings": {
+          "x": {
+            "field": "acquisition_channel",
+            "type": "nominal",
+            "label": "Acquisition channel"
+          },
+          "y": {
+            "field": "revenue_growth",
+            "type": "quantitative",
+            "label": "Revenue growth",
+            "format": "percent"
+          }
+        },
+        "valueFormat": "percent",
+        "layout": "full"
+      },
+      {
+        "id": "paid_conversion_trend",
+        "title": "Activated-to-paid conversion rate by channel",
+        "subtitle": "Paid Search fell while the other channels held or improved.",
+        "type": "line",
+        "dataset": "channel_weekly",
+        "sourceId": "synthetic_growth_sql",
+        "encodings": {
+          "x": {
+            "field": "week",
+            "type": "temporal",
+            "label": "Week"
+          },
+          "y": {
+            "field": "paid_conversion_rate",
+            "type": "quantitative",
+            "label": "Paid conversion rate",
+            "format": "percent"
+          },
+          "color": {
+            "field": "acquisition_channel",
+            "type": "nominal",
+            "label": "Channel"
+          }
+        },
+        "valueFormat": "percent",
+        "layout": "full"
+      }
+    ],
+    "tables": [
+      {
+        "id": "channel_evidence",
+        "title": "Acquisition channel evidence",
+        "subtitle": "Eight complete weeks; growth compares May 25 with April 6.",
+        "dataset": "channel_growth",
+        "sourceId": "synthetic_growth_sql",
+        "defaultSort": {
+          "field": "revenue_growth",
+          "direction": "desc"
+        },
+        "density": "spacious",
+        "layout": "full",
+        "columns": [
+          {
+            "field": "acquisition_channel",
+            "label": "Channel",
+            "type": "text"
+          },
+          {
+            "field": "signups_total",
+            "label": "Signups",
+            "format": "number"
+          },
+          {
+            "field": "revenue_total",
+            "label": "Revenue",
+            "format": "currency"
+          },
+          {
+            "field": "activation_rate",
+            "label": "Activation",
+            "format": "percent"
+          },
+          {
+            "field": "paid_conversion_rate",
+            "label": "Activated \u2192 paid",
+            "format": "percent"
+          },
+          {
+            "field": "revenue_growth",
+            "label": "Revenue growth",
+            "format": "percent",
+            "movement": true
+          },
+          {
+            "field": "tickets_per_100_signups",
+            "label": "Tickets / 100 signups",
+            "format": "number"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "synthetic_growth_sql",
+        "label": "Synthetic product-growth sample",
+        "path": "data/demo-product-growth.csv",
+        "query": {
+          "engine": "sqlite",
+          "language": "sql",
+          "id": "demo-growth-analysis-v1",
+          "executed_at": "2026-07-13T10:45:00Z",
+          "description": "Loads the synthetic weekly acquisition data and computes funnel and support rates.",
+          "sql": "SELECT\n  week_start,\n  acquisition_channel,\n  signups,\n  activated_users,\n  paid_conversions,\n  revenue_usd,\n  support_tickets,\n  1.0 * activated_users / NULLIF(signups, 0) AS activation_rate,\n  1.0 * paid_conversions / NULLIF(activated_users, 0) AS paid_conversion_rate,\n  100.0 * support_tickets / NULLIF(signups, 0) AS tickets_per_100_signups\nFROM growth\nORDER BY week_start, acquisition_channel;",
+          "tables_used": [
+            "growth"
+          ],
+          "filters": [
+            "Eight complete weeks from 2026-04-06 through 2026-05-25",
+            "All four acquisition channels",
+            "Synthetic sample; no real customers"
+          ],
+          "metric_definitions": [
+            "Activation rate = activated users / signups.",
+            "Paid conversion rate = paid conversions / activated users.",
+            "Support burden = support tickets / signups \u00d7 100.",
+            "Growth = (May 25 value - April 6 value) / April 6 value."
+          ]
+        }
+      }
+    ],
+    "blocks": [
+      {
+        "id": "title",
+        "type": "markdown",
+        "body": "# Synthetic Growth Channel Review"
+      },
+      {
+        "id": "executive_summary",
+        "type": "markdown",
+        "sourceId": "synthetic_growth_sql",
+        "body": "## Executive Summary\n\n- **Overall growth is real but less efficient.** Weekly signups increased **38.0%** and revenue increased **31.8%**, while support burden rose from **7.4 to 9.2 tickets per 100 signups**.\n- **Partners and Referral are the healthiest incremental bets.** Their weekly revenue increased **77.1%** and **56.3%**, respectively, with support burden improving.\n- **Paid Search is the exception hidden by the aggregate.** Its signups rose **47.2%**, but revenue fell **18.3%**, activated-to-paid conversion declined **5.9 percentage points**, and support burden increased by **6.4 tickets per 100 signups**.\n- **Recommendation:** shift marginal acquisition effort toward Partners and Referral while diagnosing or temporarily capping Paid Search."
+      },
+      {
+        "id": "headline_metrics",
+        "type": "metric-strip",
+        "cardIds": [
+          "weekly_signups",
+          "weekly_revenue",
+          "support_burden"
+        ]
+      },
+      {
+        "id": "growth_section",
+        "type": "markdown",
+        "sourceId": "synthetic_growth_sql",
+        "body": "## Partners and Referral turn growth into revenue\n\nPartners grew weekly signups **70.8%** and revenue **77.1%**; Referral grew signups **36.1%** and revenue **56.3%**. Both reduced support tickets per 100 signups, making them the clearest candidates for incremental investment."
+      },
+      {
+        "id": "growth_chart",
+        "type": "chart",
+        "chartId": "channel_revenue_growth",
+        "layout": "full"
+      },
+      {
+        "id": "paid_search_section",
+        "type": "markdown",
+        "sourceId": "synthetic_growth_sql",
+        "body": "## Paid Search adds volume but destroys downstream quality\n\nPaid Search signups climbed from **360 to 530**, yet weekly revenue fell from **$12.0k to $9.8k**. Activated-to-paid conversion dropped from **29.3% to 23.3%**, while support burden more than doubled from **8.3 to 14.7 tickets per 100 signups**."
+      },
+      {
+        "id": "conversion_chart",
+        "type": "chart",
+        "chartId": "paid_conversion_trend",
+        "layout": "full"
+      },
+      {
+        "id": "evidence_section",
+        "type": "markdown",
+        "body": "## Channel-level evidence\n\nUse the sortable table to compare scale, funnel quality, revenue movement, and support burden."
+      },
+      {
+        "id": "evidence_table",
+        "type": "table",
+        "tableId": "channel_evidence",
+        "layout": "full"
+      },
+      {
+        "id": "next_steps",
+        "type": "markdown",
+        "sourceId": "synthetic_growth_sql",
+        "body": "## Recommended next steps\n\n1. **Reallocate the next marginal acquisition dollar** toward Partners and Referral while maintaining Organic as the scale anchor.\n2. **Put Paid Search behind a quality gate** based on activated-to-paid conversion and tickets per 100 signups.\n3. **Trace the May deterioration** through campaign, landing page, and signup cohort."
+      },
+      {
+        "id": "further_questions",
+        "type": "markdown",
+        "body": "## Further questions\n\n- Which Paid Search campaigns account for the conversion decline?\n- Did landing-page, targeting, pricing, or onboarding changes occur around May 4?\n- Does the recommendation hold after including acquisition cost and contribution margin?"
+      },
+      {
+        "id": "caveats",
+        "type": "markdown",
+        "sourceId": "synthetic_growth_sql",
+        "body": "## Caveats and assumptions\n\nThis is a **synthetic demonstration**, not a real company recommendation. It covers eight complete weeks and contains no acquisition-cost, margin, retention, cohort-age, or campaign-level data. The findings are descriptive, not causal."
+      }
+    ]
+  },
+  "snapshot": {
+    "version": 1,
+    "generatedAt": "2026-07-13T10:45:00Z",
+    "status": "fixture",
+    "datasets": {
+      "summary": [
+        {
+          "current_week": "2026-05-25",
+          "signups": 1490,
+          "signup_growth": 0.37962962962962965,
+          "revenue_usd": 60080,
+          "revenue_growth": 0.3175438596491228,
+          "tickets_per_100_signups": 9.194630872483222,
+          "ticket_rate_change_per_100": 1.7872234650758143
+        }
+      ],
+      "weekly": [
+        {
+          "week": "2026-04-06",
+          "signups": 1080,
+          "activated_users": 661,
+          "paid_conversions": 221,
+          "revenue_usd": 45600,
+          "support_tickets": 80,
+          "activation_rate": 0.612037037037037,
+          "paid_conversion_rate": 0.33434190620272314,
+          "tickets_per_100_signups": 7.407407407407407
+        },
+        {
+          "week": "2026-04-13",
+          "signups": 1122,
+          "activated_users": 692,
+          "paid_conversions": 231,
+          "revenue_usd": 47680,
+          "support_tickets": 79,
+          "activation_rate": 0.6167557932263814,
+          "paid_conversion_rate": 0.3338150289017341,
+          "tickets_per_100_signups": 7.040998217468806
+        },
+        {
+          "week": "2026-04-20",
+          "signups": 1169,
+          "activated_users": 729,
+          "paid_conversions": 244,
+          "revenue_usd": 50400,
+          "support_tickets": 85,
+          "activation_rate": 0.6236099230111206,
+          "paid_conversion_rate": 0.3347050754458162,
+          "tickets_per_100_signups": 7.271171941830625
+        },
+        {
+          "week": "2026-04-27",
+          "signups": 1219,
+          "activated_users": 764,
+          "paid_conversions": 256,
+          "revenue_usd": 52960,
+          "support_tickets": 88,
+          "activation_rate": 0.6267432321575062,
+          "paid_conversion_rate": 0.33507853403141363,
+          "tickets_per_100_signups": 7.219031993437244
+        },
+        {
+          "week": "2026-05-04",
+          "signups": 1302,
+          "activated_users": 799,
+          "paid_conversions": 265,
+          "revenue_usd": 54920,
+          "support_tickets": 98,
+          "activation_rate": 0.6136712749615976,
+          "paid_conversion_rate": 0.3316645807259074,
+          "tickets_per_100_signups": 7.526881720430108
+        },
+        {
+          "week": "2026-05-11",
+          "signups": 1372,
+          "activated_users": 828,
+          "paid_conversions": 273,
+          "revenue_usd": 56720,
+          "support_tickets": 110,
+          "activation_rate": 0.6034985422740525,
+          "paid_conversion_rate": 0.32971014492753625,
+          "tickets_per_100_signups": 8.017492711370263
+        },
+        {
+          "week": "2026-05-18",
+          "signups": 1435,
+          "activated_users": 846,
+          "paid_conversions": 281,
+          "revenue_usd": 58520,
+          "support_tickets": 123,
+          "activation_rate": 0.5895470383275261,
+          "paid_conversion_rate": 0.3321513002364066,
+          "tickets_per_100_signups": 8.571428571428571
+        },
+        {
+          "week": "2026-05-25",
+          "signups": 1490,
+          "activated_users": 857,
+          "paid_conversions": 288,
+          "revenue_usd": 60080,
+          "support_tickets": 137,
+          "activation_rate": 0.5751677852348993,
+          "paid_conversion_rate": 0.33605600933488916,
+          "tickets_per_100_signups": 9.194630872483222
+        }
+      ],
+      "channel_growth": [
+        {
+          "acquisition_channel": "Partners",
+          "signups_total": 1266,
+          "activated_total": 915,
+          "paid_total": 377,
+          "revenue_total": 90480,
+          "tickets_total": 93,
+          "activation_rate": 0.7227488151658767,
+          "paid_conversion_rate": 0.41202185792349727,
+          "tickets_per_100_signups": 7.345971563981043,
+          "signup_growth": 0.7083333333333334,
+          "revenue_growth": 0.7714285714285715,
+          "paid_rate_change": -0.016233241802616705,
+          "ticket_rate_change_per_100": -1.5040650406504072
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups_total": 1685,
+          "activated_total": 1229,
+          "paid_total": 484,
+          "revenue_total": 96800,
+          "tickets_total": 101,
+          "activation_rate": 0.7293768545994065,
+          "paid_conversion_rate": 0.3938161106590724,
+          "tickets_per_100_signups": 5.994065281899109,
+          "signup_growth": 0.3611111111111111,
+          "revenue_growth": 0.5625,
+          "paid_rate_change": 0.02665631469979296,
+          "ticket_rate_change_per_100": -0.9523809523809526
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups_total": 3721,
+          "activated_total": 2258,
+          "paid_total": 716,
+          "revenue_total": 143200,
+          "tickets_total": 234,
+          "activation_rate": 0.6068261220102124,
+          "paid_conversion_rate": 0.3170947741364039,
+          "tickets_per_100_signups": 6.288632088148347,
+          "signup_growth": 0.21428571428571427,
+          "revenue_growth": 0.3076923076923077,
+          "paid_rate_change": 0.012406947890818865,
+          "ticket_rate_change_per_100": -0.5882352941176476
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups_total": 3517,
+          "activated_total": 1774,
+          "paid_total": 482,
+          "revenue_total": 96400,
+          "tickets_total": 372,
+          "activation_rate": 0.5044071651976116,
+          "paid_conversion_rate": 0.2717023675310034,
+          "tickets_per_100_signups": 10.577196474267842,
+          "signup_growth": 0.4722222222222222,
+          "revenue_growth": -0.18333333333333332,
+          "paid_rate_change": -0.05934959349593494,
+          "ticket_rate_change_per_100": 6.383647798742137
+        }
+      ],
+      "channel_weekly": [
+        {
+          "acquisition_channel": "Organic",
+          "signups": 420,
+          "activated_users": 248,
+          "paid_conversions": 78,
+          "revenue_usd": 15600,
+          "support_tickets": 28,
+          "activation_rate": 0.5904761904761905,
+          "paid_conversion_rate": 0.31451612903225806,
+          "tickets_per_100_signups": 6.666666666666667,
+          "week": "2026-04-06"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 360,
+          "activated_users": 205,
+          "paid_conversions": 60,
+          "revenue_usd": 12000,
+          "support_tickets": 30,
+          "activation_rate": 0.5694444444444444,
+          "paid_conversion_rate": 0.2926829268292683,
+          "tickets_per_100_signups": 8.333333333333334,
+          "week": "2026-04-06"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 120,
+          "activated_users": 82,
+          "paid_conversions": 35,
+          "revenue_usd": 8400,
+          "support_tickets": 10,
+          "activation_rate": 0.6833333333333333,
+          "paid_conversion_rate": 0.4268292682926829,
+          "tickets_per_100_signups": 8.333333333333334,
+          "week": "2026-04-06"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 180,
+          "activated_users": 126,
+          "paid_conversions": 48,
+          "revenue_usd": 9600,
+          "support_tickets": 12,
+          "activation_rate": 0.7,
+          "paid_conversion_rate": 0.38095238095238093,
+          "tickets_per_100_signups": 6.666666666666667,
+          "week": "2026-04-06"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 432,
+          "activated_users": 257,
+          "paid_conversions": 80,
+          "revenue_usd": 16000,
+          "support_tickets": 27,
+          "activation_rate": 0.5949074074074074,
+          "paid_conversion_rate": 0.311284046692607,
+          "tickets_per_100_signups": 6.25,
+          "week": "2026-04-13"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 375,
+          "activated_users": 214,
+          "paid_conversions": 63,
+          "revenue_usd": 12600,
+          "support_tickets": 31,
+          "activation_rate": 0.5706666666666667,
+          "paid_conversion_rate": 0.29439252336448596,
+          "tickets_per_100_signups": 8.266666666666667,
+          "week": "2026-04-13"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 128,
+          "activated_users": 89,
+          "paid_conversions": 37,
+          "revenue_usd": 8880,
+          "support_tickets": 10,
+          "activation_rate": 0.6953125,
+          "paid_conversion_rate": 0.4157303370786517,
+          "tickets_per_100_signups": 7.8125,
+          "week": "2026-04-13"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 187,
+          "activated_users": 132,
+          "paid_conversions": 51,
+          "revenue_usd": 10200,
+          "support_tickets": 11,
+          "activation_rate": 0.7058823529411765,
+          "paid_conversion_rate": 0.38636363636363635,
+          "tickets_per_100_signups": 5.882352941176471,
+          "week": "2026-04-13"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 445,
+          "activated_users": 269,
+          "paid_conversions": 84,
+          "revenue_usd": 16800,
+          "support_tickets": 29,
+          "activation_rate": 0.604494382022472,
+          "paid_conversion_rate": 0.31226765799256506,
+          "tickets_per_100_signups": 6.51685393258427,
+          "week": "2026-04-20"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 392,
+          "activated_users": 225,
+          "paid_conversions": 66,
+          "revenue_usd": 13200,
+          "support_tickets": 33,
+          "activation_rate": 0.5739795918367347,
+          "paid_conversion_rate": 0.29333333333333333,
+          "tickets_per_100_signups": 8.418367346938776,
+          "week": "2026-04-20"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 137,
+          "activated_users": 96,
+          "paid_conversions": 40,
+          "revenue_usd": 9600,
+          "support_tickets": 11,
+          "activation_rate": 0.7007299270072993,
+          "paid_conversion_rate": 0.4166666666666667,
+          "tickets_per_100_signups": 8.02919708029197,
+          "week": "2026-04-20"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 195,
+          "activated_users": 139,
+          "paid_conversions": 54,
+          "revenue_usd": 10800,
+          "support_tickets": 12,
+          "activation_rate": 0.7128205128205128,
+          "paid_conversion_rate": 0.38848920863309355,
+          "tickets_per_100_signups": 6.153846153846154,
+          "week": "2026-04-20"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 458,
+          "activated_users": 279,
+          "paid_conversions": 88,
+          "revenue_usd": 17600,
+          "support_tickets": 30,
+          "activation_rate": 0.6091703056768559,
+          "paid_conversion_rate": 0.3154121863799283,
+          "tickets_per_100_signups": 6.550218340611353,
+          "week": "2026-04-27"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 410,
+          "activated_users": 233,
+          "paid_conversions": 67,
+          "revenue_usd": 13400,
+          "support_tickets": 35,
+          "activation_rate": 0.5682926829268292,
+          "paid_conversion_rate": 0.2875536480686695,
+          "tickets_per_100_signups": 8.536585365853659,
+          "week": "2026-04-27"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 148,
+          "activated_users": 106,
+          "paid_conversions": 44,
+          "revenue_usd": 10560,
+          "support_tickets": 11,
+          "activation_rate": 0.7162162162162162,
+          "paid_conversion_rate": 0.41509433962264153,
+          "tickets_per_100_signups": 7.4324324324324325,
+          "week": "2026-04-27"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 203,
+          "activated_users": 146,
+          "paid_conversions": 57,
+          "revenue_usd": 11400,
+          "support_tickets": 12,
+          "activation_rate": 0.7192118226600985,
+          "paid_conversion_rate": 0.3904109589041096,
+          "tickets_per_100_signups": 5.911330049261084,
+          "week": "2026-04-27"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 472,
+          "activated_users": 288,
+          "paid_conversions": 91,
+          "revenue_usd": 18200,
+          "support_tickets": 29,
+          "activation_rate": 0.6101694915254238,
+          "paid_conversion_rate": 0.3159722222222222,
+          "tickets_per_100_signups": 6.1440677966101696,
+          "week": "2026-05-04"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 455,
+          "activated_users": 236,
+          "paid_conversions": 64,
+          "revenue_usd": 12800,
+          "support_tickets": 44,
+          "activation_rate": 0.5186813186813187,
+          "paid_conversion_rate": 0.2711864406779661,
+          "tickets_per_100_signups": 9.67032967032967,
+          "week": "2026-05-04"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 161,
+          "activated_users": 118,
+          "paid_conversions": 48,
+          "revenue_usd": 11520,
+          "support_tickets": 12,
+          "activation_rate": 0.7329192546583851,
+          "paid_conversion_rate": 0.4067796610169492,
+          "tickets_per_100_signups": 7.453416149068323,
+          "week": "2026-05-04"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 214,
+          "activated_users": 157,
+          "paid_conversions": 62,
+          "revenue_usd": 12400,
+          "support_tickets": 13,
+          "activation_rate": 0.7336448598130841,
+          "paid_conversion_rate": 0.39490445859872614,
+          "tickets_per_100_signups": 6.074766355140187,
+          "week": "2026-05-04"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 486,
+          "activated_users": 299,
+          "paid_conversions": 95,
+          "revenue_usd": 19000,
+          "support_tickets": 30,
+          "activation_rate": 0.6152263374485597,
+          "paid_conversion_rate": 0.3177257525083612,
+          "tickets_per_100_signups": 6.172839506172839,
+          "week": "2026-05-11"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 485,
+          "activated_users": 230,
+          "paid_conversions": 59,
+          "revenue_usd": 11800,
+          "support_tickets": 55,
+          "activation_rate": 0.4742268041237113,
+          "paid_conversion_rate": 0.2565217391304348,
+          "tickets_per_100_signups": 11.34020618556701,
+          "week": "2026-05-11"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 176,
+          "activated_users": 131,
+          "paid_conversions": 53,
+          "revenue_usd": 12720,
+          "support_tickets": 12,
+          "activation_rate": 0.7443181818181818,
+          "paid_conversion_rate": 0.40458015267175573,
+          "tickets_per_100_signups": 6.818181818181818,
+          "week": "2026-05-11"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 225,
+          "activated_users": 168,
+          "paid_conversions": 66,
+          "revenue_usd": 13200,
+          "support_tickets": 13,
+          "activation_rate": 0.7466666666666667,
+          "paid_conversion_rate": 0.39285714285714285,
+          "tickets_per_100_signups": 5.777777777777778,
+          "week": "2026-05-11"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 498,
+          "activated_users": 306,
+          "paid_conversions": 98,
+          "revenue_usd": 19600,
+          "support_tickets": 30,
+          "activation_rate": 0.6144578313253012,
+          "paid_conversion_rate": 0.3202614379084967,
+          "tickets_per_100_signups": 6.024096385542169,
+          "week": "2026-05-18"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 510,
+          "activated_users": 221,
+          "paid_conversions": 54,
+          "revenue_usd": 10800,
+          "support_tickets": 66,
+          "activation_rate": 0.43333333333333335,
+          "paid_conversion_rate": 0.24434389140271492,
+          "tickets_per_100_signups": 12.941176470588236,
+          "week": "2026-05-18"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 191,
+          "activated_users": 142,
+          "paid_conversions": 58,
+          "revenue_usd": 13920,
+          "support_tickets": 13,
+          "activation_rate": 0.743455497382199,
+          "paid_conversion_rate": 0.4084507042253521,
+          "tickets_per_100_signups": 6.806282722513089,
+          "week": "2026-05-18"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 236,
+          "activated_users": 177,
+          "paid_conversions": 71,
+          "revenue_usd": 14200,
+          "support_tickets": 14,
+          "activation_rate": 0.75,
+          "paid_conversion_rate": 0.4011299435028249,
+          "tickets_per_100_signups": 5.932203389830509,
+          "week": "2026-05-18"
+        },
+        {
+          "acquisition_channel": "Organic",
+          "signups": 510,
+          "activated_users": 312,
+          "paid_conversions": 102,
+          "revenue_usd": 20400,
+          "support_tickets": 31,
+          "activation_rate": 0.611764705882353,
+          "paid_conversion_rate": 0.3269230769230769,
+          "tickets_per_100_signups": 6.078431372549019,
+          "week": "2026-05-25"
+        },
+        {
+          "acquisition_channel": "Paid Search",
+          "signups": 530,
+          "activated_users": 210,
+          "paid_conversions": 49,
+          "revenue_usd": 9800,
+          "support_tickets": 78,
+          "activation_rate": 0.39622641509433965,
+          "paid_conversion_rate": 0.23333333333333334,
+          "tickets_per_100_signups": 14.716981132075471,
+          "week": "2026-05-25"
+        },
+        {
+          "acquisition_channel": "Partners",
+          "signups": 205,
+          "activated_users": 151,
+          "paid_conversions": 62,
+          "revenue_usd": 14880,
+          "support_tickets": 14,
+          "activation_rate": 0.7365853658536585,
+          "paid_conversion_rate": 0.4105960264900662,
+          "tickets_per_100_signups": 6.829268292682927,
+          "week": "2026-05-25"
+        },
+        {
+          "acquisition_channel": "Referral",
+          "signups": 245,
+          "activated_users": 184,
+          "paid_conversions": 75,
+          "revenue_usd": 15000,
+          "support_tickets": 14,
+          "activation_rate": 0.7510204081632653,
+          "paid_conversion_rate": 0.4076086956521739,
+          "tickets_per_100_signups": 5.714285714285714,
+          "week": "2026-05-25"
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "synthetic_growth_sql",
+      "label": "Synthetic product-growth sample",
+      "path": "data/demo-product-growth.csv",
+      "query": {
+        "engine": "sqlite",
+        "language": "sql",
+        "id": "demo-growth-analysis-v1",
+        "executed_at": "2026-07-13T10:45:00Z",
+        "description": "Loads the synthetic weekly acquisition data and computes funnel and support rates.",
+        "sql": "SELECT\n  week_start,\n  acquisition_channel,\n  signups,\n  activated_users,\n  paid_conversions,\n  revenue_usd,\n  support_tickets,\n  1.0 * activated_users / NULLIF(signups, 0) AS activation_rate,\n  1.0 * paid_conversions / NULLIF(activated_users, 0) AS paid_conversion_rate,\n  100.0 * support_tickets / NULLIF(signups, 0) AS tickets_per_100_signups\nFROM growth\nORDER BY week_start, acquisition_channel;",
+        "tables_used": [
+          "growth"
+        ],
+        "filters": [
+          "Eight complete weeks from 2026-04-06 through 2026-05-25",
+          "All four acquisition channels",
+          "Synthetic sample; no real customers"
+        ],
+        "metric_definitions": [
+          "Activation rate = activated users / signups.",
+          "Paid conversion rate = paid conversions / activated users.",
+          "Support burden = support tickets / signups \u00d7 100.",
+          "Growth = (May 25 value - April 6 value) / April 6 value."
+        ]
+      }
+    }
+  ],
+  "package_info": {
+    "demo": true,
+    "label": "Synthetic product-growth demo"
+  }
+}
